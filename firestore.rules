@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /salas/{codigo} {
+      // Se entra sabiendo el código: nadie puede listar las salas.
+      allow get: if request.auth != null;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(['j', 'v', 'ts'])
+        && request.resource.data.j is string
+        && request.resource.data.j.size() < 100000
+        && request.resource.data.v is int;
+      match /charla/{id} {
+        allow read: if request.auth != null;
+        allow create, update: if request.auth != null
+          && request.resource.data.keys().hasOnly(['n', 'm'])
+          && request.resource.data.n is string
+          && request.resource.data.n.size() <= 16
+          && request.resource.data.m is list
+          && request.resource.data.m.size() <= 10;
+      }
+      match /jug/{id} {
+        allow read, delete: if request.auth != null;
+        allow create, update: if request.auth != null
+          && request.resource.data.keys().hasOnly(['n', 'av', 'ts'])
+          && request.resource.data.n is string
+          && request.resource.data.n.size() <= 16;
+      }
+    }
+  }
+}

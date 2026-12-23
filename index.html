@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png"><meta name="theme-color" content="#3b2116">
+<title>Naipes del Camino</title>
+<meta name="claude:search" content="Juego de cartas de preguntas bíblicas en español para 2 a 6 amigos, cada uno desde su celular en una sala con código. Se reparte una mano de cartas y comodines, se responde escribiendo o con ayudantes y se suman puntos. También se juega contra bots o todos en un solo celular. Mesa verde azulada con naipes ilustrados y avatares de animales. Trivia bíblica, quiz cristiano.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light;--mesa:#0b5c63;--honda:#073f46;--papel:#fff5dc;--tinta:#23262b;--sol:#ffc93c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--mesa);color:var(--papel);font:500 17px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+button,input,select{font:700 17px/1.2 Nunito,system-ui,sans-serif;min-height:48px;border-radius:14px}
+button{border:0;cursor:pointer;padding:10px 18px;background:var(--honda);color:var(--papel)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.sol{background:var(--sol);color:var(--tinta);box-shadow:0 4px 0 #b98708;font-size:19px}
+.sol:active{transform:translateY(3px);box-shadow:0 1px 0 #b98708}
+main{max-width:620px;margin:0 auto;padding:16px 16px 40px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#arte{display:block;width:100%;height:clamp(230px,44vh,400px);background:#8fdcd6}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#inicio h1{font-size:clamp(38px,11vw,54px);color:var(--sol)}
+#inicio main>*+*{margin-top:16px}
+.soy{display:flex;gap:10px}.soy button{flex:none}#miav{padding:0;background:none;width:52px;height:52px;border-radius:50%}#miav .av{width:52px;height:52px}
+#codigo{text-transform:uppercase;font-weight:900}#codigo::placeholder{text-transform:none;font-weight:500}
+#avisoini{background:#b3321f;color:#fff;border-radius:14px;padding:10px 14px;font-weight:700}#uno>div>*+*{margin-top:14px}#uno>div{padding-top:12px}#uno #mas{background:#0b5c63}#uno button[data-x]{background:#0b5c63}
+#nombres{display:grid;gap:10px}
+#nombres div{display:flex;gap:8px}#nombres .eleg{padding:0;width:52px;height:52px;flex:none;background:none;border-radius:50%}#nombres .eleg svg{width:52px;height:52px;display:block}
+input,select{width:100%;border:0;background:var(--papel);color:var(--tinta);padding:0 14px}
+label{display:grid;gap:6px;font-weight:700}
+.ancho{width:100%}
+</style>
+<section id="inicio">
+<div id="portada"><svg id="arte" viewBox="0 0 700 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Naipes ilustrados, un pergamino, una lámpara y un zorro frente a una ciudad al amanecer">
+<path fill="url(#gPortada)" d="M-300 0h1300v520h-1300z"/>
+<g fill="#ffeeb0" opacity=".22"><path transform="rotate(-80 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(-60 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(-40 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(-20 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(0 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(20 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(40 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(60 350 268)" d="M350 268L322-420h56z"/><path transform="rotate(80 350 268)" d="M350 268L322-420h56z"/></g>
+<circle cx="350" cy="268" r="130" fill="#fff1b8" opacity=".28"/><circle cx="350" cy="268" r="88" fill="#fff1b8" opacity=".5"/><circle cx="350" cy="268" r="56" fill="#fffbe3"/>
+<g fill="#fff"><circle cx="110" cy="40" r="2.5"/><circle cx="210" cy="24" r="2"/><circle cx="500" cy="34" r="2.5"/><circle cx="600" cy="66" r="2"/><circle cx="40" cy="96" r="2"/></g>
+<g fill="#fff" opacity=".5"><path d="M130 214q9-22 36-15 16-24 42-6 26-5 30 21zM470 200q8-20 30-15 15-20 36-3 24-3 24 18z"/></g>
+<path fill="#d98a86" d="M-300 330q200-90 400-30t300-20 600 40v220h-1300z"/>
+<g fill="#a85c74"><path d="M214 312v-34h18v-16h12v16h22v-26q14-20 28 0v26h16v-12h16v46zM392 312v-40h14v-14h14v14h20v-22h16v22h22v40z"/></g>
+<path fill="#9c5570" d="M-300 360q180-90 440-50 200 26 430-16 260-30 430 40v210h-1300z"/>
+<path fill="url(#gPasto)" d="M-300 400q240-90 640-40 330-60 660 30v150h-1300z"/>
+<path fill="url(#gSenda)" d="M338 362q44 24-8 62T190 520h330q-50-60-90-92t-60-64z"/>
+<path fill="url(#gPasto2)" d="M-300 440q250-60 480 80h-480zM1000 440q-260-70-480 80h480z"/>
+<g transform="translate(120 400) scale(2.6)"><path d="M0 0q-3-18 2-34" stroke="url(#gTronco)" stroke-width="4.5" fill="none"/><path d="M0 0q-3-18 2-34" stroke="#6b3f1f" stroke-width="4" fill="none"/><g fill="#1f7a45"><path d="M2-34q-12-9-21 5 12-4 21-5zM2-34q12-9 21 5-12-4-21-5z"/><path d="M2-34q-14-1-17 15 9-9 17-15zM2-34q14-1 17 15-9-9-17-15z" fill="#2f9a55"/><path d="M2-34q-6-13-15-11 9 4 15 11zM2-34q6-13 15-11-9 4-15 11z"/></g></g><g transform="translate(590 404) scale(2.8)"><path d="M0 0q-3-18 2-34" stroke="url(#gTronco)" stroke-width="4.5" fill="none"/><path d="M0 0q-3-18 2-34" stroke="#6b3f1f" stroke-width="4" fill="none"/><g fill="#1f7a45"><path d="M2-34q-12-9-21 5 12-4 21-5zM2-34q12-9 21 5-12-4-21-5z"/><path d="M2-34q-14-1-17 15 9-9 17-15zM2-34q14-1 17 15-9-9-17-15z" fill="#2f9a55"/><path d="M2-34q-6-13-15-11 9 4 15 11zM2-34q6-13 15-11-9 4-15 11z"/></g></g><g transform="translate(206 342) rotate(-22)"><rect x="-41" y="-56" width="84" height="118" rx="11" fill="#04232b" opacity=".35"/><rect x="-43" y="-60" width="84" height="118" rx="11" fill="#fff8e2"/><rect x="-39.5" y="-56.5" width="77" height="111" rx="8" fill="#ffc21a"/><svg x="-36" y="-53" width="70" height="104" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice"><use href="#e0" width="100" height="120"/></svg><rect x="-36" y="-53" width="70" height="104" fill="none" stroke="#ffd76a" stroke-width="2"/></g><g transform="translate(300 316) rotate(-7)"><rect x="-41" y="-56" width="84" height="118" rx="11" fill="#04232b" opacity=".35"/><rect x="-43" y="-60" width="84" height="118" rx="11" fill="#fff8e2"/><rect x="-39.5" y="-56.5" width="77" height="111" rx="8" fill="#1c63a8"/><svg x="-36" y="-53" width="70" height="104" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice"><use href="#e1" width="100" height="120"/></svg><rect x="-36" y="-53" width="70" height="104" fill="none" stroke="#ffd76a" stroke-width="2"/></g><g transform="translate(400 316) rotate(7)"><rect x="-41" y="-56" width="84" height="118" rx="11" fill="#04232b" opacity=".35"/><rect x="-43" y="-60" width="84" height="118" rx="11" fill="#fff8e2"/><rect x="-39.5" y="-56.5" width="77" height="111" rx="8" fill="#c93a28"/><svg x="-36" y="-53" width="70" height="104" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice"><use href="#e2" width="100" height="120"/></svg><rect x="-36" y="-53" width="70" height="104" fill="none" stroke="#ffd76a" stroke-width="2"/></g><g transform="translate(494 342) rotate(22)"><rect x="-41" y="-56" width="84" height="118" rx="11" fill="#04232b" opacity=".35"/><rect x="-43" y="-60" width="84" height="118" rx="11" fill="#fff8e2"/><rect x="-39.5" y="-56.5" width="77" height="111" rx="8" fill="#8a4a9e"/><svg x="-36" y="-53" width="70" height="104" viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice"><use href="#e3" width="100" height="120"/></svg><rect x="-36" y="-53" width="70" height="104" fill="none" stroke="#ffd76a" stroke-width="2"/></g>
+<use href="#rollo" x="168" y="372" width="124" height="136"/><use href="#lampara" x="290" y="388" width="116" height="128"/><use href="#zorro" x="408" y="372" width="124" height="136"/>
+</svg><h1>Naipes del Camino</h1></div>
+<main>
+<p>Preguntas bíblicas con cartas y comodines, para jugar en una sala con tus amigos.</p>
+<div class="soy"><button id="miav" class="eleg" aria-label="Cambiar tu animalito"></button><input id="mi" maxlength="16" autocomplete="off" placeholder="Tu nombre" aria-label="Tu nombre"></div>
+<p id="avisoini" role="status" hidden></p>
+<button id="volver" class="sol ancho" hidden></button>
+<button id="crear" class="sol ancho">Crear una sala</button>
+<form id="fentrar" class="soy"><input id="codigo" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="Código de sala" aria-label="Código de sala"><button>Entrar</button></form>
+<button id="conbots" class="ancho">Practicar contra bots</button>
+<div class="dos"><button id="brank">Ranking</button><button id="bson">Sonido y música</button></div>
+<button class="ancho verreglas">Cómo se juega</button>
+<details id="uno"><summary>Jugar todos en un solo celular</summary><div>
+<button id="seguir" class="sol ancho" hidden>Continuar la partida</button>
+<h2>¿Quiénes juegan?</h2>
+<p>Tocá el animalito para cambiarlo.</p>
+<div id="nombres"></div>
+<button id="mas" class="ancho">Agregar jugador</button>
+<div class="dos">
+<label>Rondas<select id="rondas"><option value="3">3, cortita</option><option value="5" selected>5, normal</option><option value="8">8, larga</option></select></label>
+<label>Reloj<select id="reloj"><option value="0">Sin reloj</option><option value="30">30 segundos</option><option value="60">60 segundos</option></select></label>
+</div>
+<button id="empezar" class="sol ancho">Repartir y jugar</button>
+</div></details>
+</main>
+</section>
+
+<style>
+#barra{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+#barra button{padding:10px;width:46px;height:46px;min-height:46px}#barra svg{width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#barra>span:last-child{display:flex;gap:8px}#ronda{font-weight:900}
+#puntos{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+#puntos span{display:flex;align-items:center;gap:7px;background:var(--honda);border-radius:22px;padding:5px 14px 5px 5px;font-weight:700;font-size:15px;overflow-wrap:anywhere}
+#puntos .on{background:var(--sol);color:var(--tinta)}
+#mesa h2{font-size:32px;color:var(--sol);overflow-wrap:anywhere}
+#mesa .sub{margin:6px 0 18px}
+.mano{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.naipe{width:calc((100% - 24px)/3);max-width:150px;aspect-ratio:5/7;padding:8px;background:var(--c);border:6px solid var(--papel);color:var(--t,#fff);display:grid;place-items:center;align-content:center;gap:8px;font-size:14px;box-shadow:0 5px 0 var(--honda);transition:transform .15s}
+.naipe:nth-child(odd){transform:rotate(-2deg)}.naipe:nth-child(even){transform:rotate(2deg)}
+.naipe:hover{transform:translateY(-5px)}
+.naipe{position:relative;padding:0;overflow:hidden;display:flex;flex-direction:column;gap:0;border-radius:16px;animation:reparte .35s ease-out backwards;animation-delay:calc(var(--i)*70ms)}
+@keyframes reparte{from{opacity:0;translate:0 -60px;rotate:20deg}}
+.naipe svg{width:100%;flex:1;min-height:0;display:block}
+.naipe span{width:100%;padding:6px 3px;background:var(--c);line-height:1.1;min-height:42px;display:grid;place-items:center}
+.av{width:30px;height:30px;flex:none;display:block}
+.quien{display:flex;gap:14px;align-items:center;margin-bottom:18px}.quien .av{width:76px;height:76px}.quien .sub{margin:4px 0 0!important}
+.lee{display:flex;gap:10px;align-items:center;margin-bottom:14px;font-weight:700}.lee .av{width:44px;height:44px}
+.escena{display:block;width:100%;height:185px}
+#nombres [data-x]{flex:none;padding:0 14px}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.mini p{background:var(--honda);border:2px dashed #3b8a90;border-radius:14px;padding:10px 12px;font-size:15px}
+#fiesta{position:fixed;inset:0;z-index:9;pointer-events:none;display:grid;place-items:center;overflow:hidden}
+#fiesta div{background:var(--papel);color:var(--tinta);border-radius:28px;padding:18px 34px;text-align:center;box-shadow:0 10px 0 var(--honda);animation:salta 1.7s both}
+#fiesta div svg{width:110px;height:120px;display:block;margin:auto}
+#fiesta b{font:400 34px/1.1 "Lilita One",Nunito,sans-serif;display:block}
+#fiesta i{position:absolute;top:-20px;width:11px;height:18px;border-radius:3px;animation:cae 1.6s ease-in both}
+@keyframes salta{0%{transform:scale(.3);opacity:0}15%{transform:scale(1.1);opacity:1}25%,80%{transform:none;opacity:1}100%{transform:translateY(-40px);opacity:0}}
+@keyframes cae{to{transform:translateY(105vh) rotate(700deg)}}
+.podio{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:18px 0 24px}
+.podio section{flex:1;max-width:150px;text-align:center;font-weight:700;overflow-wrap:anywhere}
+.podio .av{width:72px;height:72px;margin:0 auto 4px}
+.podio div{background:var(--sol);color:var(--tinta);border-radius:14px 14px 0 0;font:400 34px/1 "Lilita One",Nunito,sans-serif;padding-top:14px;margin-top:6px}
+details{background:var(--honda);border-radius:14px;padding:12px 16px;margin:18px 0}summary{cursor:pointer;font-weight:900;min-height:28px}
+details li{margin-top:12px}details ul{padding-left:18px;margin:0}
+@keyframes gira{from{transform:perspective(900px) rotateY(85deg)}}
+.carta{background:var(--papel);color:var(--tinta);border-radius:22px;border:8px solid var(--c);overflow:hidden;box-shadow:0 7px 0 var(--honda);}
+.gira{animation:gira .4s ease-out}
+.carta header{background:var(--c);color:var(--t,#fff);display:flex;justify-content:space-between;gap:10px;padding:4px 12px 10px;font:400 20px/1.2 "Lilita One",Nunito,sans-serif}
+.carta .cuerpo{padding:20px 18px;display:grid;gap:16px;text-align:center}
+.carta h3{font-size:26px;line-height:1.15}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tres .num:disabled{opacity:.3}
+.tres .num{font:400 42px/1 "Lilita One",Nunito,sans-serif;background:var(--c);color:var(--t,#fff);min-height:96px}
+.ayu{background:#f3dfae;color:var(--tinta);padding:8px 4px;display:grid;justify-items:center;gap:2px;font-size:14px}
+.ayu svg{width:64px;height:70px}
+.ayu.ya{outline:3px solid var(--c);opacity:1}
+.ayu b{font-size:15px}
+.dato{background:#f3dfae;border-radius:14px;padding:10px 14px;font-weight:700}
+.dato small{display:block;font-size:14px;font-weight:500}
+.op{background:#fff;color:var(--tinta);border:3px solid var(--c)}
+.vale{font-weight:900}
+.resp{font:400 32px/1.1 "Lilita One",Nunito,sans-serif}
+.si{background:#1d7d46;color:#fff}.no{background:#b3321f;color:#fff}
+#tiempo{font:400 30px/1 "Lilita One",Nunito,sans-serif}
+.como{margin-top:22px}.como h3{font-size:21px;margin-bottom:10px}
+.como button{width:100%;text-align:left;margin-bottom:8px;font-weight:500;font-size:16px}
+.como b{color:var(--sol)}
+.fila{margin-bottom:14px}.fila p{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.fila span{overflow-wrap:anywhere}
+.fila i{display:block;height:22px;border-radius:11px;background:var(--sol);min-width:22px}
+.fila small{font-size:14px}
+
+</style>
+<main id="mesa" hidden>
+<div id="barra"><span id="ronda"></span><span><button id="deshacer" class="" aria-label="Deshacer" title="Deshacer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L3 10l5 5M3 10h11a6 6 0 0 1 0 11h-3"/></svg></button><button id="sonido" class="" aria-label="Sonido" title="Sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l6 5V4L8 9z"/><path class="ond" d="M18 8q3 4 0 8"/><path class="mud" d="M17 9l5 6M22 9l-5 6"/></svg></button><button  class="verreglas" aria-label="Reglas" title="Reglas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8q0-5 4-5t4 5q0 3-4 5v2M12 20v.1"/></svg></button><button id="salir" class="" aria-label="Salir" title="Salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></span></div>
+<div id="puntos"></div>
+<div id="escena" aria-live="polite"></div>
+</main>
+
+<style>
+#reglas{border:0;border-radius:22px;background:var(--papel);color:var(--tinta);max-width:560px;width:calc(100% - 32px);max-height:86vh;padding:22px}
+#reglas::backdrop{background:rgba(3,30,34,.75)}
+#reglas h2{font-size:30px;margin-bottom:12px}#reglas h3{font-size:21px;margin:18px 0 6px}
+#reglas li{margin-bottom:8px}#reglas ol,#reglas ul{padding-left:22px;margin:0}
+#reglas button{margin-top:16px}
+</style>
+<style>
+#online{max-width:620px;margin:0 auto;padding:12px 12px 24px;min-height:100vh;display:flex;flex-direction:column;gap:12px}
+#online .tope{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:900}
+#online .tope button{width:46px;height:46px;padding:10px;min-height:46px}#online .tope svg{width:26px;height:26px;display:block;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+#online .tope span:last-child{display:flex;gap:8px}
+#online h2{font-size:28px;color:var(--sol);overflow-wrap:anywhere}
+.cod{font:400 64px/1 "Lilita One",Nunito,sans-serif;letter-spacing:.12em;text-align:center;background:var(--papel);color:var(--tinta);border-radius:22px;padding:18px 8px 14px}
+.sentados{display:grid;gap:8px}.sentados p{display:flex;align-items:center;gap:12px;background:var(--honda);border-radius:30px;padding:6px 16px 6px 6px;font-weight:700;overflow-wrap:anywhere}.sentados .av{width:48px;height:48px}.sentados button{margin-left:auto;min-height:44px;padding:6px 12px;background:#0b5c63}
+.rivales{display:flex;gap:8px;justify-content:center}
+.rivales section{flex:1 1 0;max-width:130px;text-align:center;font-size:14px;font-weight:700;line-height:1.2;background:var(--honda);border-radius:18px;padding:8px 4px;border:3px solid transparent}
+.rivales .on{border-color:var(--sol)}.rivales .av{width:46px;height:46px;margin:0 auto 4px}
+.rivales span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rivales b{color:var(--sol);font-size:19px}
+.rivales em{display:flex;justify-content:center;height:30px;margin-top:3px}.rivales em svg{width:21px;height:30px;flex:none;margin:0 -4px;border:1.5px solid var(--papel);border-radius:3px}
+#centro .mano{gap:10px}
+#online{overflow-x:clip}
+#centro{flex:1;background:#0e7077;border:6px solid #6b3d1c;border-radius:34px;padding:16px 12px;display:flex;flex-direction:column;gap:12px;justify-content:center;min-height:330px}
+#centro>p{text-align:center;font-weight:700}#centro .naipe{width:calc((100% - 24px)/3);max-width:104px;font-size:13px}#centro .naipe:disabled{opacity:1}
+#centro .naipe:disabled:hover{transform:none}
+#centro .carta .cuerpo{padding:14px 12px;gap:12px}#centro .carta h3{font-size:23px}
+#manita{display:flex;justify-content:center;padding:14px 0 4px;min-height:130px}
+#manita button{flex:0 0 72px;width:72px;height:104px;margin:0 -14px;padding:0;overflow:hidden;border:4px solid var(--papel);border-radius:13px;background:var(--c);color:var(--t,#fff);display:flex;flex-direction:column;font-size:13px;line-height:1.05;box-shadow:0 4px 8px rgba(0,0,0,.35);transform:rotate(calc(var(--k)*4deg)) translateY(calc(var(--k)*var(--k)*2px));transform-origin:50% 120%;transition:transform .15s}
+#manita button:hover,#manita button:focus-visible{transform:translateY(-14px);z-index:2}
+#manita svg{width:100%;flex:1;min-height:0;display:block}#manita span{display:grid;place-items:center;min-height:32px;width:100%;padding:2px}
+#manita .com{--c:#ffc93c;color:var(--tinta)}#manita .com.lista{animation:late 1s infinite alternate;border-color:#fff}
+@keyframes late{to{box-shadow:0 0 0 5px #ffc93c}}
+.yo{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900}.yo .av{width:38px;height:38px}.yo b{color:var(--sol)}
+form.resp1{display:flex;gap:8px}form.resp1 input{border:3px solid var(--c);background:#fff}form.resp1 button{flex:none}
+#aviso{background:#b3321f;color:#fff;border-radius:14px;padding:10px 14px;font-weight:700}
+#detalle{border:0;border-radius:22px;padding:0;background:var(--papel);color:var(--tinta);max-width:420px;width:calc(100% - 32px)}#detalle::backdrop{background:rgba(3,30,34,.75)}
+#detalle>div{padding:18px;display:grid;gap:14px}#detalle h2{font-size:26px}#detalle small{font-size:14px}
+</style>
+<main id="online" hidden>
+<div class="tope"><span id="odonde"></span><span><button id="ocharla" aria-label="Charla" title="Charla"><svg viewBox="0 0 24 24"><path stroke-linejoin="round" d="M4 5h16v11h-9l-5 4v-4H4zM8 9.5h8M8 12.5h5"/></svg><b id="sinleer" hidden></b></button><button id="osonido" aria-label="Sonido" title="Sonido"><svg viewBox="0 0 24 24"><path stroke-linejoin="round" d="M4 9v6h4l6 5V4L8 9z"/><path class="ond" d="M18 8q3 4 0 8"/><path class="mud" d="M17 9l5 6M22 9l-5 6"/></svg></button><button class="verreglas" aria-label="Reglas" title="Reglas"><svg viewBox="0 0 24 24"><path d="M8 8q0-5 4-5t4 5q0 3-4 5v2M12 20v.1"/></svg></button><button id="osalir" aria-label="Salir" title="Salir"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></span></div>
+<div id="ocuerpo" style="display:contents"></div>
+</main>
+<dialog id="detalle"></dialog>
+<style>
+/* Arte: mesa de paño y madera, marcos dorados, pergamino */
+:root{--oro:#ffd76a;--linea:#b98425}
+body{background:#2a1710 repeating-linear-gradient(90deg,#3b2116 0 2px,#4a2b1c 2px 60px,#40241a 60px 62px,#513020 62px 130px);background-attachment:fixed}
+#inicio{background:linear-gradient(#0d5158,#06323a)}
+#inicio main{padding-top:8px}
+#portada{position:relative}#portada #arte{height:clamp(380px,60vh,520px)}
+#portada h1{position:absolute;inset:18px 12px auto;text-align:center;font-size:clamp(44px,13vw,76px);line-height:.92;color:#ffe08a;text-shadow:0 1px 0 #fff6cc,0 3px 0 #c07d12,0 5px 0 #7a4508,0 9px 14px rgba(20,8,30,.55)}
+button:not(.eleg):not(.naipe):not(.ayu):not(.op):not(.num):not(.si):not(.no):not(.sol):not(#manita button){background:linear-gradient(#12636b,#083c44);border:1.5px solid #2f8f94;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 0 #042329}
+.sol{background:linear-gradient(#fff0a6,#ffcb3d 45%,#ee9f1c)!important;border:1.5px solid #fff3bf!important;box-shadow:0 4px 0 #96590a,0 8px 16px rgba(0,0,0,.35)!important;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.sol:active{box-shadow:0 1px 0 #96590a!important}
+.si{background:linear-gradient(#38a866,#14663a);box-shadow:0 4px 0 #0a3f22}.no{background:linear-gradient(#d9553d,#94241a);box-shadow:0 4px 0 #5e130d}
+input,select{box-shadow:inset 0 2px 5px rgba(90,50,10,.35);background:#fff8e6}
+.av{overflow:hidden;border-radius:50%;box-shadow:0 0 0 2.5px var(--oro),0 0 0 4px #7a4d10,0 4px 8px rgba(0,0,0,.45)}
+#online,#mesa{color:#fff3d8}
+#online .tope span:first-child,#ronda{background:linear-gradient(#5b3420,#34190f);border:1.5px solid var(--linea);border-radius:14px;padding:9px 14px;box-shadow:0 3px 8px rgba(0,0,0,.4)}
+#online .tope span:last-child,#barra>span:last-child{background:none;border:0;padding:0;box-shadow:none}
+/* asientos alrededor de la mesa */
+.rivales{gap:4px;align-items:flex-start;position:relative;z-index:2;margin-bottom:-34px;padding-top:6px}
+.rivales section{background:none;border:0;padding:0;max-width:112px;transform:translateY(calc(var(--d)*var(--d)*5px))}
+.rivales section>div{position:relative;width:60px;margin:0 auto}
+.rivales .av{width:60px;height:60px;margin:0}
+.rivales section b{position:absolute;right:-10px;bottom:-4px;min-width:28px;height:28px;border-radius:14px;padding:0 5px;display:grid;place-items:center;font-size:15px;background:linear-gradient(#fff0a6,#ee9f1c);color:#3a1c06;border:2px solid #7a4508}
+.rivales section>span{position:relative;background:linear-gradient(#5b3420,#34190f);border:1.5px solid var(--linea);border-radius:10px;padding:3px 6px;margin-top:3px;box-shadow:0 3px 6px rgba(0,0,0,.4)}
+.rivales .on .av{box-shadow:0 0 0 4px #fff6c4,0 0 0 7px #ffb31e,0 0 22px 8px rgba(255,200,70,.7)}
+.rivales em{height:34px;margin-top:-1px}.rivales em svg{width:23px;height:33px;border-radius:4px;margin:0 -5px;box-shadow:-1px 2px 3px rgba(0,0,0,.45)}
+#centro,.mesita{position:relative;border:14px solid transparent;border-radius:56px;padding:46px 12px 22px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.018) 0 2px,transparent 2px 4px) padding-box,radial-gradient(ellipse at 50% 38%,#2aa296 0,#127068 45%,#07403f 100%) padding-box,linear-gradient(160deg,#c98a4a,#7a431f 28%,#a5673a 52%,#5a2d14 78%,#8d5127) border-box;box-shadow:0 14px 26px rgba(0,0,0,.55),inset 0 6px 22px rgba(0,0,0,.55)}
+#centro::before{content:"";position:absolute;inset:9px;border:1.5px solid rgba(255,215,106,.55);border-radius:36px;pointer-events:none}
+#centro>*{position:relative}#centro h2{font-size:32px;text-shadow:0 2px 0 #6e430a,0 5px 10px rgba(0,0,0,.4)}
+/* naipes */
+.naipe{border:4px solid #fff8e2;border-radius:13px;box-shadow:0 1px 0 #cdb88a,0 7px 12px rgba(0,0,0,.45);background:#0c2450}
+#centro .naipe{max-width:100px}
+.naipe:not(:disabled):hover,.naipe:focus-visible{transform:translateY(-9px) scale(1.04)}
+.carta{border:0;border-radius:24px;padding:9px;background:linear-gradient(#fffaea,#f3dfb2);box-shadow:0 0 0 2px #cba35a,0 16px 26px rgba(0,0,0,.5);overflow:visible}
+.carta header{border-radius:16px 16px 0 0;padding:9px 14px;border:2px solid var(--linea);border-bottom:0;background:linear-gradient(rgba(255,255,255,.28),rgba(0,0,0,.12)),var(--c)}
+.carta .cuerpo{border:2px solid var(--linea);border-top:0;border-radius:0 0 16px 16px;background:radial-gradient(ellipse at 50% 20%,#fffdf4,#f8e8c0)}
+.carta .escena{display:block;width:100%;border:2px solid var(--linea);border-block-width:2px}
+.preg{display:flex;align-items:center;gap:12px;text-align:left}.preg svg{flex:none;width:74px;height:92px;border-radius:9px;box-shadow:0 0 0 3px #fff8e2,0 0 0 5px var(--linea),0 5px 9px rgba(60,30,5,.4)}.preg h3{flex:1}
+#online .ayu{padding:6px 3px}#online .ayu svg{width:46px;height:50px}#online .ayu b{font-size:14px}#online .ayu{font-size:13px}
+#online .carta .cuerpo{gap:10px}#online{gap:8px}
+#online .carta .escena{height:150px!important}
+.tres .num{background:linear-gradient(rgba(255,255,255,.3),rgba(0,0,0,.15)),var(--c);border:2px solid var(--linea);box-shadow:0 4px 0 rgba(60,30,5,.55);text-shadow:0 2px 3px rgba(0,0,0,.3)}
+.ayu{background:linear-gradient(#fffaea,#f1d798);border:1.5px solid #cba35a;box-shadow:0 3px 0 #b98d45}.dato{background:linear-gradient(#fbeec6,#f1d798);border:1.5px solid #cba35a}
+.op{background:linear-gradient(#fff,#fbf0d4);box-shadow:0 3px 0 rgba(60,30,5,.35)}.cuerpo .sol{color:#3a1c06}
+/* movimiento */
+@keyframes mece{50%{transform:translateY(-7px)}}
+#arte>use{animation:mece 3s ease-in-out infinite}#arte>use:nth-of-type(2){animation-delay:-1s}#arte>use:nth-of-type(3){animation-delay:-2s}
+@keyframes atento{50%{transform:translateY(-3px) scale(1.05)}}
+.rivales .on .av{animation:atento 1.3s ease-in-out infinite}
+@keyframes feliz{0%,100%{transform:none}25%{transform:translateY(-16px) rotate(-10deg)}50%{transform:none}70%{transform:translateY(-9px) rotate(9deg)}}
+@keyframes triste{0%,100%{transform:none}20%,60%{transform:translateX(-6px) rotate(-6deg)}40%,80%{transform:translateX(6px) rotate(6deg)}}
+.rivales .on.feliz .av,.yo.feliz .av{animation:feliz .8s ease-out 2}.rivales .on.triste .av,.yo.triste .av{animation:triste .6s ease-in-out 1}
+@keyframes llega{from{translate:var(--x,0) -46vh;rotate:140deg;opacity:0}30%{opacity:1}}
+.dando button{animation:llega .5s cubic-bezier(.2,.8,.3,1) backwards;animation-delay:calc(var(--n)*130ms)}
+@keyframes tapa{to{transform:perspective(900px) rotateY(90deg);visibility:hidden}}
+@keyframes cara{from{transform:perspective(900px) rotateY(-90deg)}}
+.volteo{position:relative}.volteo .carta{animation:cara .32s ease-out .3s backwards}
+.volteo>svg{position:absolute;inset:0;width:100%;height:100%;border:5px solid #fff8e2;border-radius:24px;z-index:3;animation:tapa .3s ease-in forwards;pointer-events:none}
+.vuela{position:fixed;z-index:8;width:64px;height:90px;border:3px solid #fff8e2;border-radius:9px;box-shadow:0 8px 16px rgba(0,0,0,.5);pointer-events:none}
+/* mi mano */
+#manita{--w:min(17vw,92px);gap:8px;align-items:flex-end;min-height:calc(var(--w)*1.75);padding:12px 0 2px}
+.fan,.coms{display:flex;flex:none}
+#manita button{width:var(--w);height:calc(var(--w)*1.46);flex:none;min-height:0;margin:0;position:relative;border:3.5px solid #fff8e2;border-radius:11px;background:var(--c);box-shadow:-2px 5px 9px rgba(0,0,0,.45)}
+#manita button::after{content:"";position:absolute;inset:0;border:2px solid var(--oro);border-radius:7px;pointer-events:none}
+.fan button+button{margin-left:calc(var(--w)*-.45)!important}
+.fan i{position:absolute;left:0;top:0;width:calc(var(--w)*.37);height:calc(var(--w)*.4);display:grid;place-items:center;background:linear-gradient(rgba(255,255,255,.3),transparent),var(--c);border-radius:7px 0 11px 0;border:2px solid var(--oro)}
+.fan i svg{width:70%;height:70%;flex:none;fill:var(--t)}
+#manita .com{width:calc(var(--w)*.94);height:calc(var(--w)*1.4);background:linear-gradient(#fff0a6,#ee9f1c);transform:none}
+#manita .com+.com{margin-left:5px}
+#manita .com span{color:#3a1c06;font-weight:900;letter-spacing:-.02em;font-size:clamp(11px,2.9vw,14px);line-height:1;min-height:30px}
+#manita .com:hover{transform:translateY(-8px)}
+.yo{background:linear-gradient(#5b3420,#34190f);border:1.5px solid var(--linea);border-radius:26px;padding:6px 16px 6px 8px;align-self:center;box-shadow:0 4px 10px rgba(0,0,0,.45);flex-wrap:wrap}
+#online .tope button{position:relative;flex:none}#online .tope{white-space:nowrap}#sinleer{position:absolute;right:-6px;top:-6px;min-width:22px;height:22px;border-radius:11px;background:#e8412c;color:#fff;font-size:13px;display:grid;place-items:center;border:2px solid #fff}
+.globo{position:fixed;z-index:10;max-width:min(230px,70vw);background:#fffdf4;color:#3a1c06;font-weight:800;font-size:16px;line-height:1.25;border-radius:18px;padding:9px 14px;box-shadow:0 0 0 2px var(--linea),0 8px 18px rgba(0,0,0,.5);animation:globo 4.2s both;pointer-events:none;overflow-wrap:anywhere}
+@keyframes globo{0%{transform:scale(.4);opacity:0}6%{transform:scale(1.08);opacity:1}10%,92%{transform:none;opacity:1}100%{opacity:0}}
+#mensajes{max-height:34vh;min-height:90px;overflow-y:auto;display:grid;gap:6px;align-content:start}#mensajes p{background:#fffdf4;border:1.5px solid #cba35a;border-radius:14px;padding:7px 12px;overflow-wrap:anywhere;justify-self:start;max-width:88%}#mensajes .mio{justify-self:end;background:#d6f0c4;border-color:#6dab5a}
+.frases{display:flex;flex-wrap:wrap;gap:7px}.frases button{min-height:44px;padding:6px 13px;font-size:15px;border-radius:22px}
+#detalle label{color:inherit}#detalle select{background:#fff}#detalle .dos{gap:12px}
+#online .ayu{grid-template-columns:auto minmax(0,1fr);align-items:center;justify-items:start;column-gap:4px;row-gap:0;text-align:left;line-height:1.1;min-height:52px}
+#online .ayu svg{width:34px;height:38px;grid-row:span 2}#online .ayu b{align-self:end}
+@media(max-width:600px){#centro{border-width:11px;border-radius:46px;padding:36px 8px 12px;min-height:300px}#centro::before{inset:6px}#online .carta{padding:6px}#online .carta header{padding:6px 12px;font-size:18px}#centro .carta .cuerpo{padding:10px 9px}#centro .carta h3{font-size:21px}.preg svg{width:62px;height:77px}#online .tres{gap:6px}#online .ayu{padding:5px 4px}#online .carta .escena{height:120px!important}#online{padding-top:8px;padding-bottom:10px}.yo{padding:3px 14px 3px 6px}.yo .av{width:32px;height:32px}#manita{padding-top:8px;min-height:calc(var(--w)*1.62)}.rivales section>div,.rivales .av{width:52px}.rivales .av{height:52px}.rivales em{height:26px;overflow:hidden}}
+.eq{font-style:normal;font-weight:900;font-size:14px;border-radius:12px;padding:3px 11px;color:#fff;border:1.5px solid rgba(255,255,255,.55);white-space:nowrap}.e0{background:linear-gradient(#5aa63f,#2c6b22)}.e1{background:linear-gradient(#a65acb,#5f2a86)}
+.sentados .eq{margin-left:auto}.fila i.eq{display:inline-block;height:auto;min-width:0;margin-left:6px}.fila i.e0{background:linear-gradient(#5aa63f,#2c6b22)}.fila i.e1{background:linear-gradient(#a65acb,#5f2a86)}.marca{display:flex;justify-content:center;gap:10px}.marca .eq{font-size:16px;padding:4px 14px}
+.rivales .q0>span,.yo.q0{background:linear-gradient(#5aa63f,#2c6b22);color:#fff}.rivales .q1>span,.yo.q1{background:linear-gradient(#a65acb,#5f2a86);color:#fff}
+.rank{display:grid;gap:7px;max-height:50vh;overflow-y:auto;padding:2px}.rank p{display:flex;align-items:center;gap:11px;background:#fffdf4;border:1.5px solid #cba35a;border-radius:16px;padding:7px 11px}.rank .av{width:40px;height:40px}.rank span{overflow-wrap:anywhere}.rank small{display:block}.rank .pu{font:400 24px/1 "Lilita One",Nunito,sans-serif;color:#b3701a;min-width:24px;text-align:center}
+/* espera, puntajes y final */
+.cod{background:linear-gradient(#fffaea,#f1d798);box-shadow:0 0 0 2px #cba35a,0 10px 18px rgba(0,0,0,.4);color:#6e2a10}
+.sentados p,.como button,.mini p,#puntos span,details{background:linear-gradient(#5b3420,#34190f);border:1.5px solid var(--linea)}
+#puntos .on{background:linear-gradient(#fff0a6,#ee9f1c)}
+.podio div{background:linear-gradient(#fff0a6,#ffcb3d 40%,#c07d12);border:2px solid #fff3bf;border-bottom:0;color:#3a1c06;box-shadow:0 8px 16px rgba(0,0,0,.4)}
+#fiesta div{background:linear-gradient(#fffaea,#f1d798);box-shadow:0 0 0 4px var(--oro),0 0 0 7px #7a4508,0 18px 34px rgba(0,0,0,.55);color:#6e2a10}
+#reglas,#detalle{background:linear-gradient(#fffaea,#f5e0ae);box-shadow:0 0 0 3px var(--linea),0 20px 50px rgba(0,0,0,.6)}#reglas h2,#reglas h3,#detalle h2{color:#8a3418}
+#mesa{min-height:100vh}#mesa h2{text-shadow:0 2px 0 #6e430a}
+@media(max-width:380px){.rivales section>div,.rivales .av{width:52px}.rivales .av{height:52px}}
+</style>
+<dialog id="reglas">
+<h2>Cómo se juega</h2>
+<ol>
+<li>Se reparten 5 naipes por participante, más 2 comodines.</li>
+<li>El primero señala un naipe del compañero de la derecha y elige qué pregunta contestar: 1, 2 o 3.</li>
+<li>Si responde bien, con o sin ayuda, se lleva el naipe boca abajo a su propio mazo.</li>
+<li>Si no sabe la respuesta, el naipe va debajo del mazo principal.</li>
+<li>El compañero toma otro naipe para volver a tener 5, y sigue el turno del que está a la derecha.</li>
+<li>Al final se suman los puntos, más 1 punto por cada naipe. Gana el que suma más.</li>
+</ol>
+<p>En la sala, cada uno ve solo su mano y tiene un tiempo para escribir la respuesta. Si no coincide justo, el dueño del naipe decide si vale.</p>
+
+<h3>Las cartas</h3>
+<ul><li><b>Amarilla:</b> personajes.</li><li><b>Azul:</b> lugares.</li><li><b>Roja:</b> naturaleza y objetos.</li><li><b>Violeta:</b> generales.</li></ul>
+<h3>En equipos</h3>
+<p>Con 4 o 6 jugadores pueden jugar en dos equipos, Olivo y Vid. Se sientan intercalados, cada uno suma lo suyo y gana el equipo con más puntos.</p>
+<h3>Puntos y ayudantes</h3>
+<ul>
+<li><b>Sin ayuda: 5 puntos.</b></li>
+<li><b>Rollo, 3 puntos.</b> Te da la cita, para que la busques en tu Biblia.</li>
+<li><b>Chispa, 2 puntos.</b> Te da una pista.</li>
+<li><b>Enredo, 1 punto.</b> Te muestra la respuesta mezclada con tres mentiras.</li>
+</ul>
+<p>Si usás más de un ayudante, vale el puntaje más bajo.</p>
+<h3>Comodines</h3>
+<p>Son cartas de tu mano. Algunas se tiran en el turno de otro. Cuando podés usarla, la carta brilla. Una vez usada, sale de la partida.</p>
+<ul id="listacom"></ul>
+<button id="cerrar" class="sol ancho">Entendido</button>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gAtar" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#f2683f"/><stop offset="0.50" stop-color="#ffb55e"/><stop offset="1.00" stop-color="#ffe9ad"/></linearGradient><linearGradient id="gDuna1" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#f0a062"/><stop offset="1.00" stop-color="#d9764a"/></linearGradient><linearGradient id="gDuna2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#c65b38"/><stop offset="1.00" stop-color="#8a3324"/></linearGradient><linearGradient id="gDuna3" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#8b3a28"/><stop offset="1.00" stop-color="#4f1c1a"/></linearGradient><linearGradient id="gManto" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#37aab0"/><stop offset="1.00" stop-color="#0c4a55"/></linearGradient><linearGradient id="gTun" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#fffaf0"/><stop offset="1.00" stop-color="#d8c096"/></linearGradient><linearGradient id="gPiel" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#dba277"/><stop offset="1.00" stop-color="#a86a43"/></linearGradient><linearGradient id="gDia" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#3f9fe0"/><stop offset="0.50" stop-color="#a9dcf5"/><stop offset="1.00" stop-color="#fff0c9"/></linearGradient><linearGradient id="gMon1" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#a9b9e2"/><stop offset="1.00" stop-color="#d6d4ea"/></linearGradient><linearGradient id="gMon2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#6f86c2"/><stop offset="1.00" stop-color="#a4afd8"/></linearGradient><linearGradient id="gMuro" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#ffe6b3"/><stop offset="1.00" stop-color="#d79c55"/></linearGradient><linearGradient id="gMuroS" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#c98a48"/><stop offset="1.00" stop-color="#8f5a2c"/></linearGradient><radialGradient id="gOro" cx="0.35" cy="0.3" r="0.8"><stop offset="0.00" stop-color="#fff6c4"/><stop offset="0.50" stop-color="#ffcf4a"/><stop offset="1.00" stop-color="#c07d12"/></radialGradient><linearGradient id="gPasto" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#79c46d"/><stop offset="1.00" stop-color="#2a7a4a"/></linearGradient><linearGradient id="gPasto2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#3f9a55"/><stop offset="1.00" stop-color="#145238"/></linearGradient><linearGradient id="gSenda" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fff0c2"/><stop offset="1.00" stop-color="#d9a75a"/></linearGradient><linearGradient id="gVerde" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#8fd9ec"/><stop offset="0.50" stop-color="#e6f7d8"/><stop offset="1.00" stop-color="#fff8d0"/></linearGradient><linearGradient id="gRio" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#7fdcf0"/><stop offset="1.00" stop-color="#1b7fae"/></linearGradient><radialGradient id="gCopa" cx="0.35" cy="0.3" r="0.8"><stop offset="0.00" stop-color="#a6dc62"/><stop offset="0.50" stop-color="#3f9f46"/><stop offset="1.00" stop-color="#14603a"/></radialGradient><radialGradient id="gCopa2" cx="0.35" cy="0.3" r="0.8"><stop offset="0.00" stop-color="#7cc653"/><stop offset="0.50" stop-color="#267a3e"/><stop offset="1.00" stop-color="#0d4a30"/></radialGradient><linearGradient id="gTronco" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#a8713c"/><stop offset="1.00" stop-color="#54301a"/></linearGradient><radialGradient id="gFruta" cx="0.35" cy="0.3" r="0.8"><stop offset="0.00" stop-color="#ffb27a"/><stop offset="0.50" stop-color="#e8412c"/><stop offset="1.00" stop-color="#96161c"/></radialGradient><linearGradient id="gNoche" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#1d1147"/><stop offset="0.50" stop-color="#5a2c8e"/><stop offset="1.00" stop-color="#b368c4"/></linearGradient><linearGradient id="gHoja" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fffdf0"/><stop offset="1.00" stop-color="#ecd5a0"/></linearGradient><linearGradient id="gHojaS" x1="0" y1="0" x2="1" y2="0"><stop offset="0.00" stop-color="#d8b978"/><stop offset="1.00" stop-color="#fff3d2"/></linearGradient><linearGradient id="gTapa" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#a8323a"/><stop offset="1.00" stop-color="#5e1420"/></linearGradient><radialGradient id="gHalo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.00" stop-color="#fff7cf"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient><linearGradient id="gDorso" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#1c5a9c"/><stop offset="1.00" stop-color="#0c2450"/></linearGradient><radialGradient id="gMed" cx="0.5" cy="0.4" r="0.8"><stop offset="0.00" stop-color="#4d92cf"/><stop offset="1.00" stop-color="#173f78"/></radialGradient><linearGradient id="gOroL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fff1ae"/><stop offset="0.50" stop-color="#f0b429"/><stop offset="1.00" stop-color="#a86a0c"/></linearGradient><linearGradient id="gCom" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fff3b8"/><stop offset="1.00" stop-color="#f4b52c"/></linearGradient><linearGradient id="gBarro" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#f0935a"/><stop offset="1.00" stop-color="#9c4020"/></linearGradient><linearGradient id="gPerg" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fffbe8"/><stop offset="1.00" stop-color="#eccf90"/></linearGradient><linearGradient id="gZorro" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#ff9a4a"/><stop offset="1.00" stop-color="#cc501a"/></linearGradient><linearGradient id="gLlama" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#fff3a0"/><stop offset="0.50" stop-color="#ffb21e"/><stop offset="1.00" stop-color="#ff5a1e"/></linearGradient><radialGradient id="b0" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#c9f0ff"/><stop offset="0.50" stop-color="#4aa3d8"/><stop offset="1.00" stop-color="#1f5f9a"/></radialGradient><radialGradient id="b1" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#d9f7b8"/><stop offset="0.50" stop-color="#6dbb5a"/><stop offset="1.00" stop-color="#2c7a3c"/></radialGradient><radialGradient id="b2" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffd9c2"/><stop offset="0.50" stop-color="#f08a66"/><stop offset="1.00" stop-color="#b34a36"/></radialGradient><radialGradient id="b3" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#fff2b0"/><stop offset="0.50" stop-color="#ffc94a"/><stop offset="1.00" stop-color="#d68a14"/></radialGradient><radialGradient id="b4" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffdcec"/><stop offset="0.50" stop-color="#dd86b4"/><stop offset="1.00" stop-color="#96437a"/></radialGradient><radialGradient id="b5" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#e2d8ff"/><stop offset="0.50" stop-color="#9f86e0"/><stop offset="1.00" stop-color="#5a3fa8"/></radialGradient><radialGradient id="lana" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#f1ece2"/><stop offset="1.00" stop-color="#c9bda8"/></radialGradient><radialGradient id="cara" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffe6cc"/><stop offset="0.50" stop-color="#eebf94"/><stop offset="1.00" stop-color="#c98a5c"/></radialGradient><radialGradient id="mel" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#f08a35"/><stop offset="0.50" stop-color="#b8501a"/><stop offset="1.00" stop-color="#702a0c"/></radialGradient><radialGradient id="mel2" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffac55"/><stop offset="0.50" stop-color="#dc7425"/><stop offset="1.00" stop-color="#9a4512"/></radialGradient><radialGradient id="leo" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffe8a0"/><stop offset="0.50" stop-color="#ffc355"/><stop offset="1.00" stop-color="#dc8f25"/></radialGradient><radialGradient id="plu" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#eef3fa"/><stop offset="1.00" stop-color="#afc0d6"/></radialGradient><radialGradient id="pez" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#9af0f5"/><stop offset="0.50" stop-color="#2fb4d4"/><stop offset="1.00" stop-color="#0f6a96"/></radialGradient><radialGradient id="pezv" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#e8fffb"/><stop offset="0.50" stop-color="#a8ecf0"/><stop offset="1.00" stop-color="#5cc4d8"/></radialGradient><linearGradient id="ale" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#ffb259"/><stop offset="0.50" stop-color="#f0761f"/><stop offset="1.00" stop-color="#b04510"/></linearGradient><radialGradient id="cam" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#f6cd8c"/><stop offset="0.50" stop-color="#d9a159"/><stop offset="1.00" stop-color="#a06a2c"/></radialGradient><radialGradient id="camh" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#fff0cf"/><stop offset="0.50" stop-color="#f0cd94"/><stop offset="1.00" stop-color="#cc9a58"/></radialGradient><radialGradient id="bur" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#cfd3df"/><stop offset="0.50" stop-color="#9196a8"/><stop offset="1.00" stop-color="#5c6074"/></radialGradient><radialGradient id="burh" cx=".38" cy=".28" r=".85"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#e6e6ee"/><stop offset="1.00" stop-color="#b9bac8"/></radialGradient><pattern id="pRom" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M5 0l5 5-5 5-5-5z" fill="none" stroke="#6ea6dc" stroke-width=".5" opacity=".45"/><circle cx="5" cy="5" r=".8" fill="#ffd76a" opacity=".5"/></pattern><linearGradient id="gPortada" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#1b3a78"/><stop offset="0.33" stop-color="#7a5a9c"/><stop offset="0.67" stop-color="#f59a6c"/><stop offset="1.00" stop-color="#ffdf98"/></linearGradient></defs>
+<symbol id="dorso" viewBox="0 0 100 140"><path fill="url(#gDorso)" d="M0 0h100v140H0z"/><path fill="url(#pRom)" d="M0 0h100v140H0z"/><path fill="none" stroke="#ffd76a" stroke-width="2.2" d="M6 6h88v128H6z"/><path d="M11 32V11h21M15 27q0-12 12-12M20 20q7 0 8 8-8-1-8-8z" fill="none" stroke="url(#gOroL)" stroke-width="1.7" stroke-linecap="round"/><g transform="translate(100 0) scale(-1 1)"><path d="M11 32V11h21M15 27q0-12 12-12M20 20q7 0 8 8-8-1-8-8z" fill="none" stroke="url(#gOroL)" stroke-width="1.7" stroke-linecap="round"/></g><g transform="translate(0 140) scale(1 -1)"><path d="M11 32V11h21M15 27q0-12 12-12M20 20q7 0 8 8-8-1-8-8z" fill="none" stroke="url(#gOroL)" stroke-width="1.7" stroke-linecap="round"/></g><g transform="translate(100 140) scale(-1 -1)"><path d="M11 32V11h21M15 27q0-12 12-12M20 20q7 0 8 8-8-1-8-8z" fill="none" stroke="url(#gOroL)" stroke-width="1.7" stroke-linecap="round"/></g><g stroke="#ffd76a" stroke-width="1.8" stroke-linecap="round"><path transform="rotate(0 50 70)" d="M50 30v5"/><path transform="rotate(15 50 70)" d="M50 34v5"/><path transform="rotate(30 50 70)" d="M50 30v5"/><path transform="rotate(45 50 70)" d="M50 34v5"/><path transform="rotate(60 50 70)" d="M50 30v5"/><path transform="rotate(75 50 70)" d="M50 34v5"/><path transform="rotate(90 50 70)" d="M50 30v5"/><path transform="rotate(105 50 70)" d="M50 34v5"/><path transform="rotate(120 50 70)" d="M50 30v5"/><path transform="rotate(135 50 70)" d="M50 34v5"/><path transform="rotate(150 50 70)" d="M50 30v5"/><path transform="rotate(165 50 70)" d="M50 34v5"/><path transform="rotate(180 50 70)" d="M50 30v5"/><path transform="rotate(195 50 70)" d="M50 34v5"/><path transform="rotate(210 50 70)" d="M50 30v5"/><path transform="rotate(225 50 70)" d="M50 34v5"/><path transform="rotate(240 50 70)" d="M50 30v5"/><path transform="rotate(255 50 70)" d="M50 34v5"/><path transform="rotate(270 50 70)" d="M50 30v5"/><path transform="rotate(285 50 70)" d="M50 34v5"/><path transform="rotate(300 50 70)" d="M50 30v5"/><path transform="rotate(315 50 70)" d="M50 34v5"/><path transform="rotate(330 50 70)" d="M50 30v5"/><path transform="rotate(345 50 70)" d="M50 34v5"/></g><circle cx="50" cy="70" r="29" fill="#a86a0c"/><circle cx="50" cy="69" r="28.5" fill="#ffd76a"/><circle cx="50" cy="69.5" r="26" fill="url(#gMed)"/><path fill="#1f7a5c" d="M25 77q25-13 50 0a26 26 0 0 1-50 0z"/><path fill="#ffe2a0" d="M48 73q8 8-6 22h17q-2-14-7-22z"/><circle cx="58" cy="54" r="13" fill="url(#gHalo)" opacity=".6"/><use href="#lampara" x="29" y="44" width="40" height="44"/></symbol>
+<symbol id="e0" viewBox="0 0 100 120"><path fill="url(#gAtar)" d="M0 0h100v120H0z"/><circle cx="73" cy="38" r="27" fill="#fff3c0" opacity=".3"/><circle cx="73" cy="38" r="18" fill="#fff3c0" opacity=".5"/><circle cx="73" cy="38" r="12" fill="#fffbe6"/><g fill="#fff" opacity=".45"><path d="M4 22q6-7 13-3 7-7 14 1 7-1 8 4H4zM60 12q5-5 11-2 6-4 11 2 5 0 6 3H60z"/></g><path fill="url(#gDuna1)" d="M0 74q22-17 48-5t52-7v58H0z"/><path fill="url(#gDuna2)" d="M0 88q34-16 62-2 22 8 38-3v37H0z"/><g transform="translate(90 86) scale(0.7)"><path d="M0 0q-3-18 2-34" stroke="url(#gTronco)" stroke-width="4.5" fill="none"/><path d="M0 0q-3-18 2-34" stroke="#6b3f1f" stroke-width="4" fill="none"/><g fill="#1f7a45"><path d="M2-34q-12-9-21 5 12-4 21-5zM2-34q12-9 21 5-12-4-21-5z"/><path d="M2-34q-14-1-17 15 9-9 17-15zM2-34q14-1 17 15-9-9-17-15z" fill="#2f9a55"/><path d="M2-34q-6-13-15-11 9 4 15 11zM2-34q6-13 15-11-9 4-15 11z"/></g></g><path fill="url(#gDuna3)" d="M0 106q44-14 100 0v14H0z"/><ellipse cx="46" cy="112" rx="30" ry="4" fill="#2c0f10" opacity=".4"/><path d="M72 112V48q0-14-10-13-8 1-8 8" stroke="#4a2814" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M71 110V50" stroke="#a8713c" stroke-width="1.5"/><path fill="url(#gTun)" d="M22 112q0-46 24-54 24 8 24 54-24 5-48 0z"/><path fill="url(#gManto)" d="M20 112q-1-46 25-55-7 30-3 57-12 1-22-2zM72 112q1-46-25-55 14 26 9 57 9 0 16-2z"/><path d="M27 108q0-26 10-40M65 108q0-26-9-40" stroke="#8fe0dc" stroke-width="1.5" fill="none" opacity=".6"/><path d="M42 82h15" stroke="#b5432c" stroke-width="5"/><path d="M52 84l3 14" stroke="#b5432c" stroke-width="3"/><path d="M58 74q8 2 13-4" stroke="url(#gManto)" stroke-width="9" stroke-linecap="round" fill="none"/><circle cx="71" cy="69" r="4.5" fill="url(#gPiel)"/><path fill="url(#gTun)" d="M29 62Q24 20 46 20t19 42q-18 8-36 0z"/><path d="M31 34q15-7 31 0" stroke="#b5432c" stroke-width="4.5" fill="none"/><path fill="url(#gPiel)" d="M34 38q12-5 25 0 1 24-12.5 24T34 38z"/><path fill="#4a2814" d="M34 47q5 5 12 3 8 2 13-3 1 24-12.5 25Q33 70 34 47z"/><path d="M43 55q4 2 7 0" stroke="#e8b08a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M37 41q3-2 6 0M50 41q3-2 6 0" stroke="#4a2814" stroke-width="1.6" fill="none"/><circle cx="41" cy="45" r="1.7" fill="#1e1410"/><circle cx="53" cy="45" r="1.7" fill="#1e1410"/><g><path d="M12 116v-8M24 116v-8" stroke="#3a2a22" stroke-width="2.5"/><g fill="#fff8ea"><circle cx="11" cy="102" r="6"/><circle cx="19" cy="99" r="7"/><circle cx="26" cy="103" r="6"/><circle cx="18" cy="106" r="7"/></g><ellipse cx="7" cy="99" rx="4.5" ry="5.5" fill="#4a3a33"/><circle cx="6" cy="98" r=".9" fill="#fff"/></g></symbol><symbol id="e1" viewBox="0 0 100 120"><path fill="url(#gDia)" d="M0 0h100v120H0z"/><circle cx="20" cy="22" r="17" fill="#fff6c9" opacity=".5"/><circle cx="20" cy="22" r="9" fill="#fffbe0"/><g fill="#fff" opacity=".9"><path d="M52 20q5-9 14-5 6-8 15 0 9-1 10 6H52z"/><path d="M2 42q5-6 11-3 5-5 11 0 6 0 7 4H2z" opacity=".7"/></g><path fill="url(#gMon1)" d="M0 66l18-22 14 14 20-28 22 28 12-12 14 16v40H0z"/><path fill="#fff" d="M52 30l8 11-6-2-4 4-4-4z"/><path fill="url(#gMon2)" d="M0 78l22-20 18 14 26-18 34 22v30H0z"/><g fill="url(#gMuro)"><path d="M34 74V54h32v20z"/><path d="M34.0 50h5v5h-5z"/><path d="M42.0 50h5v5h-5z"/><path d="M50.0 50h5v5h-5z"/><path d="M58.0 50h5v5h-5z"/></g><path fill="url(#gOro)" d="M38 50q0-15 12-17 12 2 12 17z"/><path d="M50 34v-4" stroke="#c07d12" stroke-width="1.8"/><circle cx="50" cy="29" r="2" fill="url(#gOro)"/><path fill="#8f5a2c" d="M42 60q2-4 4 0v8h-4zM54 60q2-4 4 0v8h-4z"/><g fill="url(#gMuro)"><path d="M8 100V74h84v26z"/><path d="M24.0 70h5v5h-5z"/><path d="M32.0 70h5v5h-5z"/><path d="M40.0 70h5v5h-5z"/><path d="M48.0 70h5v5h-5z"/><path d="M56.0 70h5v5h-5z"/><path d="M64.0 70h5v5h-5z"/><path d="M72.0 70h5v5h-5z"/><path d="M8 100V62h18v38zM74 100V62h18v38z"/><path d="M7.0 57h4.6v4.6h-4.6z"/><path d="M14.4 57h4.6v4.6h-4.6z"/><path d="M21.7 57h4.6v4.6h-4.6z"/><path d="M73.0 57h4.6v4.6h-4.6z"/><path d="M80.4 57h4.6v4.6h-4.6z"/><path d="M87.7 57h4.6v4.6h-4.6z"/></g><path fill="url(#gMuroS)" d="M20 62h6v38h-6zM86 62h6v38h-6zM60 54h6v18h-6z" opacity=".65"/><g stroke="#b57b3c" stroke-width=".9" opacity=".7"><path d="M27 82h14M32 88h10M60 80h12M58 88h14M29 94h10M62 94h10M10 72h7M10 84h7M76 78h7M76 90h7"/></g><path fill="#4d2a14" d="M41 100V86q9-13 18 0v14z"/><path fill="#ffcf70" d="M44 100V88q6-9 12 0v12z"/><path fill="#7a4520" d="M44 100V88q3-5 6-6v18z"/><path fill="#5b3417" d="M12 68q2-4 4 0v6h-4zM78 68q2-4 4 0v6h-4z"/><path fill="url(#gPasto)" d="M0 99q50-9 100 0v21H0z"/><path fill="url(#gSenda)" d="M43 99h14q-9 9 14 21H29q23-12 14-21z"/><path fill="url(#gPasto2)" d="M0 110q16-6 30 10H0zM100 108q-18-4-27 12h27z"/><g transform="translate(9 112) scale(0.95)"><path d="M0 0q-3-18 2-34" stroke="url(#gTronco)" stroke-width="4.5" fill="none"/><path d="M0 0q-3-18 2-34" stroke="#6b3f1f" stroke-width="4" fill="none"/><g fill="#1f7a45"><path d="M2-34q-12-9-21 5 12-4 21-5zM2-34q12-9 21 5-12-4-21-5z"/><path d="M2-34q-14-1-17 15 9-9 17-15zM2-34q14-1 17 15-9-9-17-15z" fill="#2f9a55"/><path d="M2-34q-6-13-15-11 9 4 15 11zM2-34q6-13 15-11-9 4-15 11z"/></g></g><g transform="translate(92 113) scale(1.05)"><path d="M0 0q-3-18 2-34" stroke="url(#gTronco)" stroke-width="4.5" fill="none"/><path d="M0 0q-3-18 2-34" stroke="#6b3f1f" stroke-width="4" fill="none"/><g fill="#1f7a45"><path d="M2-34q-12-9-21 5 12-4 21-5zM2-34q12-9 21 5-12-4-21-5z"/><path d="M2-34q-14-1-17 15 9-9 17-15zM2-34q14-1 17 15-9-9-17-15z" fill="#2f9a55"/><path d="M2-34q-6-13-15-11 9 4 15 11zM2-34q6-13 15-11-9 4-15 11z"/></g></g></symbol><symbol id="e2" viewBox="0 0 100 120"><path fill="url(#gVerde)" d="M0 0h100v120H0z"/><path fill="#fff8d0" opacity=".55" d="M82 14L40 120h22zM82 14L0 90v24zM82 14L84 120h16V96z"/><circle cx="82" cy="14" r="10" fill="#fffbe0"/><path fill="#a8d8a0" d="M0 70q24-18 50-5t50-7v40H0z"/><path fill="url(#gPasto)" d="M0 82q40-15 100-2v24H0z"/><path fill="url(#gRio)" d="M0 98q26-8 52 0t48-2v24H0z"/><path d="M6 104q7-3 14 0M34 112q7-3 14 0M76 106q7-3 14 0M60 116q6-2 11 0" stroke="#dff8ff" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="46" cy="93" rx="24" ry="3.5" fill="#0d4a30" opacity=".45"/><path fill="url(#gTronco)" d="M38 94q5-14 3-34l-10-12 4-2 10 9 2-13h4l1 14 11-11 4 3-14 15q-2 18 5 31-10 4-20 0z"/><circle cx="26" cy="45" r="17" fill="url(#gCopa2)"/><circle cx="68" cy="46" r="17" fill="url(#gCopa2)"/><circle cx="47" cy="30" r="23" fill="url(#gCopa)"/><circle cx="33" cy="38" r="14" fill="url(#gCopa)"/><circle cx="62" cy="38" r="14" fill="url(#gCopa)"/><g fill="#c9f08a" opacity=".55"><ellipse cx="38" cy="19" rx="6" ry="3" transform="rotate(-25 38 19)"/><ellipse cx="55" cy="22" rx="5" ry="2.5"/><ellipse cx="26" cy="32" rx="5" ry="2.5" transform="rotate(-25 26 32)"/><ellipse cx="66" cy="31" rx="4" ry="2"/></g><g fill="url(#gFruta)"><circle cx="30" cy="46" r="4.5"/><circle cx="45" cy="26" r="4.5"/><circle cx="60" cy="40" r="4.5"/><circle cx="47" cy="44" r="4.5"/><circle cx="73" cy="50" r="4.5"/><circle cx="19" cy="50" r="4"/><circle cx="62" cy="21" r="4"/></g><g fill="#fff" opacity=".8"><circle cx="28.5" cy="44" r="1.2"/><circle cx="43.5" cy="24" r="1.2"/><circle cx="58.5" cy="38" r="1.2"/><circle cx="45.5" cy="42" r="1.2"/><circle cx="71.5" cy="48" r="1.2"/></g><g transform="rotate(-24 78 92)"><path fill="#f07a1e" d="M62 92l-10-8q3 8 0 16z"/><path fill="url(#gOro)" d="M60 92q9-12 22-9 9 3 12 9-3 6-12 9-13 3-22-9z"/><path fill="#f07a1e" d="M72 84q5-7 12-5l-3 5z"/><path d="M83 85q-4 7 0 14" stroke="#c07d12" stroke-width="1.4" fill="none"/><circle cx="87" cy="90" r="1.6" fill="#23262b"/></g><g fill="#e8fbff"><circle cx="58" cy="102" r="1.6"/><circle cx="64" cy="107" r="1.3"/><circle cx="54" cy="107" r="1.2"/></g><g fill="#fff"><path d="M8 20q7-1 11 5 6-10 14-9-3 9-10 13-8 5-15-2l-4-1 4-2z"/></g><g fill="#fff"><circle cx="12" cy="90" r="2"/><circle cx="22" cy="87" r="2"/><circle cx="90" cy="86" r="2"/></g><g fill="#ffcf4a"><circle cx="12" cy="90" r=".8"/><circle cx="22" cy="87" r=".8"/><circle cx="90" cy="86" r=".8"/></g></symbol><symbol id="e3" viewBox="0 0 100 120"><path fill="url(#gNoche)" d="M0 0h100v120H0z"/><g fill="#fff5cf"><circle cx="12" cy="14" r="1.3"/><circle cx="28" cy="8" r=".9"/><circle cx="88" cy="18" r="1.4"/><circle cx="74" cy="9" r=".9"/><circle cx="8" cy="42" r="1"/><circle cx="93" cy="44" r="1"/><circle cx="20" cy="30" r=".9"/><circle cx="80" cy="33" r=".9"/></g><g fill="#ffe9a0" opacity=".28"><path d="M50 74L-6 26v-16zM50 74L18-4h16zM50 74L46-4h12zM50 74L72-4h16zM50 74L106 8v18zM50 74L-6 62v-14zM50 74L106 46v14z"/></g><circle cx="50" cy="56" r="34" fill="url(#gHalo)" opacity=".4"/><circle cx="50" cy="42" r="16" fill="url(#gHalo)" opacity=".7"/><path fill="#fffbe0" d="M50 20l3.5 17.5L71 41l-17.5 3.5L50 62l-3.5-17.5L29 41l17.5-3.5z"/><path fill="#3a1540" d="M0 104q50-14 100 0v16H0z"/><path fill="url(#gTronco)" d="M26 96h48l7 24H19z"/><path d="M30 104h40M28 112h44" stroke="#3f2110" stroke-width="1.5"/><path fill="url(#gTapa)" d="M6 74q24-6 44 6 20-12 44-6v28q-24-6-44 6-20-12-44-6z"/><path fill="url(#gHojaS)" d="M10 68q22-6 40 7v28q-18-11-40-6z"/><path fill="url(#gHoja)" d="M90 68q-22-6-40 7v28q18-11 40-6z"/><path fill="url(#gHoja)" d="M12 65q22-5 38 9v26q-17-11-38-7z"/><path fill="#fffdf2" d="M88 65q-22-5-38 9v26q17-11 38-7z"/><g stroke="#b08a50" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M18 72q14-2 25 5M18 78q14-2 25 5M18 84q14-2 25 5M57 77q11-7 25-5M57 83q11-7 25-5M57 89q11-7 25-5"/></g><path fill="#d8323c" d="M62 71l6-2v24l-3-3-3 5z"/></symbol><symbol id="a0" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="url(#b0)"/><path d="M12 32A42 42 0 0 1 46 6q-22 8-34 26z" fill="#fff" opacity=".4"/><path fill="#2f7fc4" d="M14 92q36-22 72 0v14H14z"/><path fill="#8fd0ff" d="M14 92q36-22 72 0l-3 5q-33-19-66 0z"/><g fill="url(#lana)"><circle cx="22" cy="62" r="13"/><circle cx="78" cy="62" r="13"/><circle cx="19" cy="45" r="13"/><circle cx="81" cy="45" r="13"/><circle cx="29" cy="28" r="14"/><circle cx="71" cy="28" r="14"/><circle cx="50" cy="21" r="16"/><circle cx="28" cy="76" r="11"/><circle cx="72" cy="76" r="11"/></g><path fill="url(#cara)" d="M27 45Q9 42 7 54q9 9 22 2zM73 45q18-3 20 9-9 9-22 2z"/><path fill="#f2a08c" d="M24 48q-9 0-12 5 6 3 13 0zM76 48q9 0 12 5-6 3-13 0z"/><path fill="url(#cara)" d="M50 32q24 0 24 24 0 30-24 32-24-2-24-32 0-24 24-24z"/><g fill="url(#lana)"><circle cx="38" cy="33" r="9"/><circle cx="50" cy="29" r="11"/><circle cx="62" cy="33" r="9"/></g><g fill="#ff7d6e" opacity=".42"><ellipse cx="33" cy="67" rx="6" ry="4"/><ellipse cx="67" cy="67" rx="6" ry="4"/></g><ellipse cx="39" cy="55" rx="5.6" ry="6.8" fill="#2a1a16"/><ellipse cx="39" cy="57.6" rx="3.6" ry="2.8" fill="#7a4a2c" opacity=".75"/><circle cx="40.9" cy="52.6" r="2.1" fill="#fff"/><circle cx="37.0" cy="57.2" r="1" fill="#fff" opacity=".9"/><ellipse cx="61" cy="55" rx="5.6" ry="6.8" fill="#2a1a16"/><ellipse cx="61" cy="57.6" rx="3.6" ry="2.8" fill="#7a4a2c" opacity=".75"/><circle cx="62.9" cy="52.6" r="2.1" fill="#fff"/><circle cx="59.0" cy="57.2" r="1" fill="#fff" opacity=".9"/><path d="M45 66q5-3 10 0-1 5-5 5t-5-5z" fill="#a85a4a"/><path d="M44 74q6 9 12 0-6 3-12 0z" fill="#4a1f18"/><path d="M47.0 77.3q3.0-3 6 0-3.0 4-6 0z" fill="#ff7f7f"/></symbol><symbol id="a1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="url(#b1)"/><path d="M12 32A42 42 0 0 1 46 6q-22 8-34 26z" fill="#fff" opacity=".4"/><path fill="#2c7a4a" d="M14 92q36-22 72 0v14H14z"/><path fill="#9be08a" d="M14 92q36-22 72 0l-3 5q-33-19-66 0z"/><g fill="url(#mel)"><path transform="rotate(0 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(30 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(60 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(90 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(120 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(150 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(180 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(210 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(240 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(270 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(300 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><path transform="rotate(330 50 52)" d="M50 4q11 9 8 24H42q-3-15 8-24z"/><circle cx="50" cy="52" r="36"/></g><g fill="url(#mel2)"><path transform="rotate(15 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(45 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(75 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(105 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(135 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(165 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(195 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(225 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(255 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(285 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(315 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><path transform="rotate(345 50 52)" d="M50 13q8 7 6 17H44q-2-10 6-17z"/><circle cx="50" cy="52" r="29"/></g><circle cx="27" cy="33" r="8" fill="url(#leo)"/><circle cx="73" cy="33" r="8" fill="url(#leo)"/><circle cx="27" cy="33" r="4" fill="#c9683a"/><circle cx="73" cy="33" r="4" fill="#c9683a"/><path fill="url(#leo)" d="M50 27q27 0 27 28 0 27-27 28-27-1-27-28 0-28 27-28z"/><g fill="#ff7d6e" opacity=".42"><ellipse cx="31" cy="64" rx="6" ry="4"/><ellipse cx="69" cy="64" rx="6" ry="4"/></g><path d="M32 42q6-5 11-1M57 41q5-4 11 1" stroke="#a34a14" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="38" cy="51" rx="5.6" ry="6.8" fill="#2a1a16"/><ellipse cx="38" cy="53.6" rx="3.6" ry="2.8" fill="#7a4a2c" opacity=".75"/><circle cx="39.9" cy="48.6" r="2.1" fill="#fff"/><circle cx="36.0" cy="53.2" r="1" fill="#fff" opacity=".9"/><ellipse cx="62" cy="51" rx="5.6" ry="6.8" fill="#2a1a16"/><ellipse cx="62" cy="53.6" rx="3.6" ry="2.8" fill="#7a4a2c" opacity=".75"/><circle cx="63.9" cy="48.6" r="2.1" fill="#fff"/><circle cx="60.0" cy="53.2" r="1" fill="#fff" opacity=".9"/><g fill="#fff4d6"><ellipse cx="43" cy="69" rx="10" ry="8"/><ellipse cx="57" cy="69" rx="10" ry="8"/></g><path fill="#5a2414" d="M42 60q8-4 16 0-2 7-8 8-6-1-8-8z"/><path fill="#fff" opacity=".5" d="M45 61q3-1 6 0l-3 2z"/><path d="M44 73q6 9 12 0-6 3-12 0z" fill="#4a1f18"/><path d="M47.0 76.3q3.0-3 6 0-3.0 4-6 0z" fill="#ff7f7f"/><g fill="#b8743a"><circle cx="38" cy="69" r="1"/><circle cx="41" cy="72" r="1"/><circle cx="62" cy="69" r="1"/><circle cx="59" cy="72" r="1"/></g></symbol><symbol id="a2" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="url(#b2)"/><path d="M12 32A42 42 0 0 1 46 6q-22 8-34 26z" fill="#fff" opacity=".4"/><path fill="url(#plu)" d="M50 10q25 0 26 30 1 10 12 24 8 14 4 42H8q-4-28 4-42 11-14 12-24 1-30 26-30z"/><path d="M20 82q8 7 16 0 8 7 14 0 7 7 14 0 8 7 16 0M16 95q9 6 17 0 9 6 17 0 9 6 17 0 8 6 17 0" stroke="#9db2cc" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M45 12q-4-9 2-10 1 5 4 8 1-7 7-7-1 6-5 10z" fill="url(#plu)"/><g fill="#ff7d6e" opacity=".42"><ellipse cx="31" cy="52" rx="6" ry="4"/><ellipse cx="69" cy="52" rx="6" ry="4"/></g><ellipse cx="37" cy="41" rx="6.0" ry="7.3" fill="#2a1a16"/><ellipse cx="37" cy="43.8" rx="3.9" ry="3.0" fill="#7a4a2c" opacity=".75"/><circle cx="39.1" cy="38.4" r="2.3" fill="#fff"/><circle cx="34.8" cy="43.4" r="1.08" fill="#fff" opacity=".9"/><ellipse cx="63" cy="41" rx="6.0" ry="7.3" fill="#2a1a16"/><ellipse cx="63" cy="43.8" rx="3.9" ry="3.0" fill="#7a4a2c" opacity=".75"/><circle cx="65.1" cy="38.4" r="2.3" fill="#fff"/><circle cx="60.8" cy="43.4" r="1.08" fill="#fff" opacity=".9"/><path fill="url(#ale)" d="M39 50q11-8 22 0-4 11-11 15-7-4-11-15z"/><path d="M40 51q10 5 20 0" stroke="#9a3f0c" stroke-width="1.8" fill="none"/><g><path d="M52 62q17 11 36 1" stroke="#3b7a34" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#5cb050"><path d="M64 68q1-11 12-12-1 10-12 12zM77 68q3-10 14-9-3 9-14 9zM68 70q8 0 11 9-10 0-11-9z"/></g></g></symbol><symbol id="a3" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="url(#b3)"/><path d="M12 32A42 42 0 0 1 46 6q-22 8-34 26z" fill="#fff" opacity=".4"/><g fill="#fff" opacity=".55"><circle cx="16" cy="26" r="4"/><circle cx="24" cy="15" r="2.6"/><circle cx="84" cy="20" r="3.4"/></g><path fill="url(#ale)" d="M30 26Q36 4 56 6q-3 6 2 9 9-3 14 3-5 4-3 12zM18 50Q2 44 2 62q0 12 17 9zM82 50q16-6 16 12 0 12-17 9z"/><path d="M40 22q4-9 12-11M9 57l9 2M91 57l-9 2" stroke="#ffd9a0" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="59" rx="36" ry="37" fill="url(#pez)"/><path fill="url(#pezv)" d="M20 72q30-14 60 0-9 24-30 24T20 72z"/><g fill="none" stroke="#fff" stroke-width="2" opacity=".45"><path d="M22 47q4 5 8 0M31 38q4 5 8 0M61 38q4 5 8 0M70 47q4 5 8 0M46 34q4 5 8 0"/></g><g fill="#ff7d6e" opacity=".42"><ellipse cx="27" cy="69" rx="6" ry="4"/><ellipse cx="73" cy="69" rx="6" ry="4"/></g><ellipse cx="36" cy="55" rx="7.0" ry="8.5" fill="#2a1a16"/><ellipse cx="36" cy="58.2" rx="4.5" ry="3.5" fill="#7a4a2c" opacity=".75"/><circle cx="38.4" cy="52.0" r="2.6" fill="#fff"/><circle cx="33.5" cy="57.8" r="1.25" fill="#fff" opacity=".9"/><ellipse cx="64" cy="55" rx="7.0" ry="8.5" fill="#2a1a16"/><ellipse cx="64" cy="58.2" rx="4.5" ry="3.5" fill="#7a4a2c" opacity=".75"/><circle cx="66.4" cy="52.0" r="2.6" fill="#fff"/><circle cx="61.5" cy="57.8" r="1.25" fill="#fff" opacity=".9"/><path d="M40 73q10-6 20 0-3 11-10 11t-10-11z" fill="#d8486a"/><path d="M43 74q7-3 14 0-2 6-7 6t-7-6z" fill="#7a1c34"/></symbol><symbol id="a4" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="url(#b4)"/><path d="M12 32A42 42 0 0 1 46 6q-22 8-34 26z" fill="#fff" opacity=".4"/><path fill="#8a2f6a" d="M14 92q36-22 72 0v14H14z"/><path fill="#ffb9dc" d="M14 92q36-22 72 0l-3 5q-33-19-66 0z"/><path fill="url(#cam)" d="M30 32Q13 14 14 32q3 13 15 13zM70 32q17-18 16 0-3 13-15 13z"/><path fill="#e8a58a" d="M27 33q-8-8-8 0 1 7 8 8zM73 33q8-8 8 0-1 7-8 8z"/><path fill="url(#cam)" d="M50 18q24 0 23 28 0 12 3 20 0 24-26 25-26-1-26-25 3-8 3-20-1-28 23-28z"/><g fill="#7a4a1e"><circle cx="38" cy="19" r="8"/><circle cx="50" cy="13" r="10"/><circle cx="62" cy="19" r="8"/></g><path d="M44 10q5-5 11-1" stroke="#b9803e" stroke-width="2.4" fill="none" stroke-linecap="round"/><ellipse cx="37" cy="43" rx="5.6" ry="6.8" fill="#2a1a16"/><ellipse cx="37" cy="45.6" rx="3.6" ry="2.8" fill="#7a4a2c" opacity=".75"/><circle cx="38.9" cy="40.6" r="2.1" fill="#fff"/><circle cx="35.0" cy="45.2" r="1" fill="#fff" opacity=".9"/><ellipse cx="63" cy="43" rx="5.6" ry="6.8" fill="#2a1a16"/><ellipse cx="63" cy="45.6" rx="3.6" ry="2.8" fill="#7a4a2c" opacity=".75"/><circle cx="64.9" cy="40.6" r="2.1" fill="#fff"/><circle cx="61.0" cy="45.2" r="1" fill="#fff" opacity=".9"/><path d="M29 38q7-6 15 0M56 38q8-6 15 0" stroke="#5a3210" stroke-width="3.4" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="70" rx="25" ry="18" fill="url(#camh)"/><g fill="#ff7d6e" opacity=".42"><ellipse cx="28" cy="59" rx="6" ry="4"/><ellipse cx="72" cy="59" rx="6" ry="4"/></g><ellipse cx="41" cy="63" rx="3" ry="4" fill="#7a4a24"/><ellipse cx="59" cy="63" rx="3" ry="4" fill="#7a4a24"/><path d="M35 75q15 10 30 0" stroke="#7a4a24" stroke-width="2.8" fill="none" stroke-linecap="round"/><path d="M27 55q23 9 46 0" stroke="#c43a3a" stroke-width="3.6" fill="none"/><circle cx="28" cy="57" r="3.4" fill="#ffd34a"/><circle cx="72" cy="57" r="3.4" fill="#ffd34a"/></symbol><symbol id="a5" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="url(#b5)"/><path d="M12 32A42 42 0 0 1 46 6q-22 8-34 26z" fill="#fff" opacity=".4"/><path fill="#c4652a" d="M14 92q36-22 72 0v14H14z"/><path fill="#ffd08a" d="M14 92q36-22 72 0l-3 5q-33-19-66 0z"/><path fill="url(#bur)" d="M32 38Q10 16 20 1q20 5 24 32zM68 38Q90 16 80 1 60 6 56 33z"/><path fill="#f3b3ac" d="M32 31Q19 16 23 8q12 5 15 21zM68 31Q81 16 77 8q-12 5-15 21z"/><path fill="url(#bur)" d="M50 24q25 0 24 26 0 9 2 17 0 23-26 24-26-1-26-24 2-8 2-17-1-26 24-26z"/><path fill="#3f4356" d="M38 28q2-17 12-19 10 2 12 19-5-4-7 5-2-8-5-1-3-7-5 1-2-9-7-5z"/><ellipse cx="37" cy="47" rx="5.9" ry="7.1" fill="#2a1a16"/><ellipse cx="37" cy="49.7" rx="3.8" ry="2.9" fill="#7a4a2c" opacity=".75"/><circle cx="39.0" cy="44.5" r="2.2" fill="#fff"/><circle cx="34.9" cy="49.3" r="1.05" fill="#fff" opacity=".9"/><ellipse cx="63" cy="47" rx="5.9" ry="7.1" fill="#2a1a16"/><ellipse cx="63" cy="49.7" rx="3.8" ry="2.9" fill="#7a4a2c" opacity=".75"/><circle cx="65.0" cy="44.5" r="2.2" fill="#fff"/><circle cx="60.9" cy="49.3" r="1.05" fill="#fff" opacity=".9"/><path d="M31 37q6-5 11-1M58 36q5-4 11 1" stroke="#3f4356" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="72" rx="25" ry="17" fill="url(#burh)"/><g fill="#ff7d6e" opacity=".42"><ellipse cx="29" cy="61" rx="6" ry="4"/><ellipse cx="71" cy="61" rx="6" ry="4"/></g><ellipse cx="41" cy="67" rx="3" ry="4" fill="#5c6074"/><ellipse cx="59" cy="67" rx="3" ry="4" fill="#5c6074"/><path d="M42 76q8 12 16 0-8 3-16 0z" fill="#4a1f18"/><path d="M46.0 80.4q4.0-3 8 0-4.0 4-8 0z" fill="#ff7f7f"/><path fill="#fff" d="M46 77.5h8v4q-4 2-8 0z"/></symbol>
+<symbol id="k-investiga" viewBox="0 0 100 120"><path fill="url(#gCom)" d="M0 0h100v120H0z"/><g fill="#fff" opacity=".38"><path transform="rotate(0 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(30 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(60 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(90 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(120 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(150 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(180 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(210 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(240 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(270 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(300 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(330 50 60)" d="M50 60L43-40h14z"/></g><circle cx="50" cy="61" r="44" fill="#b87a10" opacity=".25"/><circle cx="50" cy="60" r="43" fill="#fffbe8"/><circle cx="50" cy="60" r="39" fill="none" stroke="#e0a024" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><path d="M64 76l20 24" stroke="#7a4a22" stroke-width="12" stroke-linecap="round"/><circle cx="46" cy="54" r="27" fill="#a9dcf5" stroke="#23262b" stroke-width="7"/><path d="M33 48q4-10 14-10" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></symbol><symbol id="k-otra" viewBox="0 0 100 120"><path fill="url(#gCom)" d="M0 0h100v120H0z"/><g fill="#fff" opacity=".38"><path transform="rotate(0 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(30 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(60 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(90 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(120 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(150 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(180 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(210 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(240 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(270 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(300 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(330 50 60)" d="M50 60L43-40h14z"/></g><circle cx="50" cy="61" r="44" fill="#b87a10" opacity=".25"/><circle cx="50" cy="60" r="43" fill="#fffbe8"/><circle cx="50" cy="60" r="39" fill="none" stroke="#e0a024" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><path d="M24 52q4-24 28-24 16 0 23 12M76 72q-4 24-28 24-16 0-23-12" stroke="#1c63a8" stroke-width="10" fill="none" stroke-linecap="round"/><path fill="#1c63a8" d="M84 26v26H60zM16 98V72h24z"/></symbol><symbol id="k-vale2" viewBox="0 0 100 120"><path fill="url(#gCom)" d="M0 0h100v120H0z"/><g fill="#fff" opacity=".38"><path transform="rotate(0 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(30 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(60 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(90 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(120 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(150 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(180 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(210 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(240 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(270 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(300 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(330 50 60)" d="M50 60L43-40h14z"/></g><circle cx="50" cy="61" r="44" fill="#b87a10" opacity=".25"/><circle cx="50" cy="60" r="43" fill="#fffbe8"/><circle cx="50" cy="60" r="39" fill="none" stroke="#e0a024" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><rect x="18" y="26" width="42" height="60" rx="7" fill="#8a4a9e"/><rect x="38" y="38" width="42" height="60" rx="7" fill="#fff" stroke="#8a4a9e" stroke-width="5"/><text x="59" y="77" text-anchor="middle" font-family="Lilita One,Nunito,sans-serif" font-size="27" fill="#8a4a9e">x2</text></symbol><symbol id="k-sopla" viewBox="0 0 100 120"><path fill="url(#gCom)" d="M0 0h100v120H0z"/><g fill="#fff" opacity=".38"><path transform="rotate(0 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(30 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(60 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(90 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(120 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(150 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(180 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(210 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(240 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(270 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(300 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(330 50 60)" d="M50 60L43-40h14z"/></g><circle cx="50" cy="61" r="44" fill="#b87a10" opacity=".25"/><circle cx="50" cy="60" r="43" fill="#fffbe8"/><circle cx="50" cy="60" r="39" fill="none" stroke="#e0a024" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><path d="M14 48h44q15-1 13-14-4-12-17-7M14 64h62q14 1 12 14-4 11-16 6M14 80h32q12 1 10 12-3 9-13 5" stroke="#1c63a8" stroke-width="8" fill="none" stroke-linecap="round"/></symbol><symbol id="k-ayuda" viewBox="0 0 100 120"><path fill="url(#gCom)" d="M0 0h100v120H0z"/><g fill="#fff" opacity=".38"><path transform="rotate(0 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(30 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(60 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(90 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(120 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(150 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(180 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(210 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(240 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(270 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(300 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(330 50 60)" d="M50 60L43-40h14z"/></g><circle cx="50" cy="61" r="44" fill="#b87a10" opacity=".25"/><circle cx="50" cy="60" r="43" fill="#fffbe8"/><circle cx="50" cy="60" r="39" fill="none" stroke="#e0a024" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><circle cx="33" cy="46" r="13" fill="#c98a5c"/><circle cx="67" cy="46" r="13" fill="#8a5a38"/><path fill="#1c63a8" d="M12 100q0-38 21-38t21 38z"/><path fill="#c93a28" d="M46 100q0-38 21-38t21 38z"/><path fill="#fff" d="M50 94q-18-12-12-21 7-7 12 2 5-9 12-2 6 9-12 21z"/></symbol><symbol id="k-alpiste" viewBox="0 0 100 120"><path fill="url(#gCom)" d="M0 0h100v120H0z"/><g fill="#fff" opacity=".38"><path transform="rotate(0 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(30 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(60 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(90 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(120 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(150 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(180 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(210 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(240 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(270 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(300 50 60)" d="M50 60L43-40h14z"/><path transform="rotate(330 50 60)" d="M50 60L43-40h14z"/></g><circle cx="50" cy="61" r="44" fill="#b87a10" opacity=".25"/><circle cx="50" cy="60" r="43" fill="#fffbe8"/><circle cx="50" cy="60" r="39" fill="none" stroke="#e0a024" stroke-width="1.8" stroke-dasharray="1 4" stroke-linecap="round"/><path fill="#7a4a22" d="M16 72h68q-4 30-34 30T16 72z"/><path fill="#e0a24a" d="M20 72q6-22 30-22t30 22z"/><g fill="#8a5a1c"><ellipse cx="38" cy="63" rx="5" ry="3"/><ellipse cx="52" cy="57" rx="5" ry="3"/><ellipse cx="63" cy="66" rx="5" ry="3"/><ellipse cx="50" cy="68" rx="5" ry="3"/></g><g fill="#e0a24a" stroke="#8a5a1c" stroke-width="2"><ellipse cx="34" cy="32" rx="6" ry="4"/><ellipse cx="54" cy="24" rx="6" ry="4"/><ellipse cx="68" cy="38" rx="6" ry="4"/></g></symbol><symbol id="rollo" viewBox="0 0 100 110"><ellipse cx="50" cy="105" rx="34" ry="5" fill="#000" opacity=".2"/><path d="M38 88v14M62 88v14" stroke="#7a4a22" stroke-width="7" stroke-linecap="round"/><path d="M20 52Q4 56 8 74M80 52q16-6 13-24" stroke="#7a4a22" stroke-width="6" fill="none" stroke-linecap="round"/><path fill="url(#gPerg)" d="M20 22h60v64H20z"/><path fill="#e8c987" d="M66 22h14v64H66z"/><rect x="10" y="10" width="80" height="16" rx="8" fill="url(#gPerg)"/><rect x="10" y="80" width="80" height="16" rx="8" fill="#e8c987"/><circle cx="10" cy="18" r="7" fill="#a8622c"/><circle cx="90" cy="18" r="7" fill="#a8622c"/><circle cx="10" cy="88" r="7" fill="#a8622c"/><circle cx="90" cy="88" r="7" fill="#a8622c"/><circle cx="39" cy="46" r="5" fill="#23262b"/><circle cx="61" cy="46" r="5" fill="#23262b"/><circle cx="41" cy="44" r="1.6" fill="#fff"/><circle cx="63" cy="44" r="1.6" fill="#fff"/><path d="M40 58q10 11 20 0" stroke="#23262b" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="32" cy="56" r="4.5" fill="#ff9a7a" opacity=".55"/><circle cx="68" cy="56" r="4.5" fill="#ff9a7a" opacity=".55"/><path d="M32 72h36" stroke="#c39a55" stroke-width="3"/></symbol>
+<symbol id="lampara" viewBox="0 0 100 110"><ellipse cx="48" cy="105" rx="32" ry="5" fill="#000" opacity=".2"/><path fill="url(#gLlama)" d="M82 6q18 20 8 34-8 10-17 2-12-14 9-36z"/><path fill="#ff7a2f" d="M82 20q9 11 4 19-5 5-9 0-4-7 5-19z"/><path d="M14 58Q-4 56 6 74q6 9 16 6" stroke="#b4532a" stroke-width="8" fill="none"/><path fill="url(#gBarro)" d="M12 62q0-16 30-16 20 0 42-6 8 4 4 10-8 40-42 42Q12 92 12 62z"/><path fill="#b4532a" d="M88 50q-8 40-42 42-20 0-28-12 44 6 60-36z"/><path fill="#b4532a" d="M32 90h30l6 13H26z"/><ellipse cx="42" cy="48" rx="16" ry="5" fill="#6e2a10"/><path d="M20 62q2-9 12-10" stroke="#ffd0a0" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".8"/><circle cx="29" cy="75" r="4" fill="#ff8a6a" opacity=".6"/><circle cx="61" cy="74" r="4" fill="#ff8a6a" opacity=".6"/><circle cx="34" cy="64" r="5" fill="#23262b"/><circle cx="56" cy="64" r="5" fill="#23262b"/><circle cx="36" cy="62" r="1.6" fill="#fff"/><circle cx="58" cy="62" r="1.6" fill="#fff"/><path d="M38 74q7 9 14 0z" fill="#23262b"/></symbol>
+<symbol id="zorro" viewBox="0 0 100 110"><ellipse cx="50" cy="105" rx="34" ry="5" fill="#000" opacity=".2"/><path fill="url(#gZorro)" d="M66 96q34 4 30-30-2-14-10-20 0 24-22 32z"/><path fill="#fff5dc" d="M86 46q12 8 10 24-8-6-12-8 4-8 2-16z"/><path fill="url(#gZorro)" d="M30 60h40l6 42H24z"/><path fill="#fff5dc" d="M40 62h20l-4 34h-12z"/><path fill="url(#gZorro)" d="M14 6l22 14h28L86 6l2 34Q80 62 50 74 20 62 12 40z"/><path fill="#5b2a14" d="M19 14l12 9-13 9zM81 14l-12 9 13 9z"/><path fill="#fff5dc" d="M13 42q20 0 37 16 17-16 37-16-8 22-37 32-29-10-37-32z"/><path d="M28 38q7-7 14 0M58 38q7-7 14 0" stroke="#23262b" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="50" cy="60" rx="6" ry="4.500" fill="#23262b"/><path d="M50 65q8 6 14-2" stroke="#23262b" stroke-width="2.500" fill="none" stroke-linecap="round"/></symbol>
+</svg>
+
+<script src="config.js"></script>
+<script src="conexion.js"></script>
+<script>
+{
+// ---- Preguntas: pregunta|respuesta|cita|pista|mentira|mentira|mentira. Cada 3 líneas forman un naipe.
+const CAT=[
+{n:'Personajes',c:'#ffc21a',t:'#23262b',f:'#ffb38a',i:'<circle cx="25" cy="14" r="10"/><path d="M5 48q0-21 20-21t20 21z"/>',q:`
+¿Quién construyó un arca por orden de Dios?|Noé|Génesis 6:13-14|Subió con su familia y muchísimos animales|Abraham|Moisés|Enoc
+¿Quién interpretó los sueños del faraón?|José|Génesis 41:15-16|Sus hermanos lo habían vendido|Daniel|Jacob|Aarón
+¿Qué hermana de Aarón tocó el pandero después de cruzar el mar?|Miriam (María)|Éxodo 15:20|También era hermana de Moisés|Débora|Rut|Séfora
+¿Quién guio a Israel después de la muerte de Moisés?|Josué|Josué 1:1-2|Hay un libro de la Biblia con su nombre|Caleb|Gedeón|Samuel
+¿Qué mujer escondió a los espías en Jericó?|Rahab|Josué 2:1-4|Ató un cordón rojo en su ventana|Dalila|Jael|Ester
+¿Qué jueza atendía al pueblo debajo de una palmera?|Débora|Jueces 4:4-5|Acompañó a Barac a la batalla|Ana|Hulda|Noemí
+¿Quién venció a los madianitas con solo 300 hombres?|Gedeón|Jueces 7:7|Había pedido una señal con un vellón de lana|Sansón|Jefté|Saúl
+¿A quién le contó Sansón el secreto de su fuerza?|A Dalila|Jueces 16:17-18|Le habían ofrecido plata para averiguarlo|A su madre|A Rahab|A Jael
+¿Quién fue el primer rey de Israel?|Saúl|1 Samuel 10:21-24|Era más alto que todo el pueblo|David|Salomón|Jeroboam
+¿Qué mujer pidió un hijo y prometió dedicarlo a Dios?|Ana|1 Samuel 1:11|Su hijo fue el profeta Samuel|Sara|Raquel|Rut
+¿Qué hijo de Saúl fue gran amigo de David?|Jonatán|1 Samuel 18:1-4|Le regaló su manto, su espada y su arco|Absalón|Joab|Abner
+¿Qué profeta reprendió a David con la historia de una corderita?|Natán|2 Samuel 12:1-7|Su nombre empieza con N|Gad|Samuel|Elías
+¿Qué reina arriesgó su vida ante el rey para salvar a su pueblo?|Ester|Ester 4:16|Mardoqueo la había criado|Vasti|Jezabel|Atalía
+¿Quién perdió hijos y bienes en un día y aun así adoró a Dios?|Job|Job 1:18-22|Tres amigos fueron a visitarlo|Jeremías|Oseas|Amós
+¿Quién pasó una noche en el foso de los leones?|Daniel|Daniel 6:16-22|Oraba tres veces por día|David|Sansón|Ezequiel
+¿Qué profeta tomó un barco para huir de Dios?|Jonás|Jonás 1:3|Hubo una gran tormenta y lo tiraron al mar|Joel|Amós|Miqueas
+¿Quién dirigió la reconstrucción de los muros de Jerusalén?|Nehemías|Nehemías 2:17|Era copero del rey|Esdras|Zorobabel|Hageo
+¿Quién fue la madre de Juan el Bautista?|Elisabet|Lucas 1:57-60|Era pariente de María|Ana|Marta|Salomé
+¿Qué ángel le anunció a María el nacimiento de Jesús?|Gabriel|Lucas 1:26-31|También se le apareció a Zacarías|Miguel|Rafael|Uriel
+¿Quién se subió a un árbol para ver pasar a Jesús?|Zaqueo|Lucas 19:2-4|Era bajo de estatura y cobraba impuestos|Bartimeo|Mateo|Jairo
+¿Quién fue de noche a hacerle preguntas a Jesús?|Nicodemo|Juan 3:1-2|Era un fariseo importante|Caifás|Natanael|Zaqueo
+¿A quién resucitó Jesús cuando llevaba cuatro días muerto?|A Lázaro|Juan 11:39-44|Sus hermanas eran Marta y María|A Eutico|A Jairo|A Esteban
+¿Qué discípulo caminó sobre el agua hacia Jesús?|Pedro|Mateo 14:28-29|Se asustó por el viento y empezó a hundirse|Juan|Andrés|Felipe
+¿Quién entregó a Jesús por treinta monedas de plata?|Judas Iscariote|Mateo 26:14-16|Era el que llevaba la bolsa del dinero|Pilato|Tomás|Barrabás
+¿A quién obligaron a cargar la cruz de Jesús?|A Simón de Cirene|Marcos 15:21|Era el padre de Alejandro y de Rufo|A José de Arimatea|A Barrabás|A Nicodemo
+¿Quién puso el cuerpo de Jesús en su propia tumba nueva?|José de Arimatea|Mateo 27:57-60|Era un hombre rico|Simón Pedro|Lázaro|Jairo
+Según Marcos, ¿a quién se le apareció primero Jesús resucitado?|A María Magdalena|Marcos 16:9|Su apodo viene del pueblo de Magdala|A Pedro|A Juan|A Marta
+¿Qué discípulo no creyó hasta ver las heridas de Jesús?|Tomás|Juan 20:24-28|Le decían Dídimo, que significa mellizo|Mateo|Bartolomé|Santiago
+¿Quién murió apedreado por hablar de Jesús?|Esteban|Hechos 7:59-60|Era uno de los siete elegidos para servir las mesas|Bernabé|Felipe|Silas
+¿Quién cantaba con Pablo en la cárcel de Filipos?|Silas|Hechos 16:25|Su nombre tiene cinco letras|Timoteo|Bernabé|Tito
+¿Quién mató a su hermano Abel?|Caín|Génesis 4:8|Trabajaba la tierra|Set|Cam|Esaú
+¿Quién era la esposa de Abraham?|Sara|Génesis 17:15|Se rio al oír que tendría un hijo de anciana|Rebeca|Lea|Raquel
+¿Quién era el hermano mellizo de Jacob?|Esaú|Génesis 25:25-27|Era velludo y le gustaba cazar|Isaac|Labán|Ismael
+¿Quién hablaba al pueblo en lugar de Moisés?|Aarón|Éxodo 4:14-16|Era su hermano|Josué|Hur|Caleb
+¿Con quién se casó Rut en Belén?|Con Booz|Rut 4:13|Era dueño del campo donde ella juntaba espigas|Con Elimelec|Con Obed|Con Isaí
+¿A qué sacerdote ayudaba el niño Samuel?|A Elí|1 Samuel 3:1|Su nombre tiene tres letras|A Aarón|A Sadoc|A Esdras
+¿Cómo se llamaba el padre de David?|Isaí|1 Samuel 16:1|Vivía en Belén y tenía varios hijos|Booz|Saúl|Obed
+¿Qué hijo de David se rebeló y quedó enganchado en un árbol?|Absalón|2 Samuel 18:9|Era famoso por su cabellera|Salomón|Adonías|Amnón
+¿Qué rey mandó hacer una enorme estatua de oro?|Nabucodonosor|Daniel 3:1|Reinaba en Babilonia|Ciro|Darío|Asuero
+¿Qué anciano tomó en brazos al niño Jesús en el templo?|Simeón|Lucas 2:25-28|Sabía que no moriría sin ver al Mesías|Zacarías|Nicodemo|Gamaliel
+¿Qué rey quiso matar al niño Jesús?|Herodes|Mateo 2:13|Los sabios no volvieron a avisarle|César Augusto|Pilato|Agripa
+¿Quién era el hermano de Simón Pedro?|Andrés|Juan 1:40|También era pescador|Juan|Felipe|Mateo
+¿Qué ciego llamó a gritos a Jesús al salir de Jericó?|Bartimeo|Marcos 10:46-47|Su nombre significa «hijo de Timeo»|Zaqueo|Jairo|Malco
+¿Quién se lavó las manos delante de la multitud?|Pilato|Mateo 27:24|Era el gobernador romano|Herodes|Caifás|Félix
+¿Qué vendedora de púrpura creyó en Filipos?|Lidia|Hechos 16:14|Empieza con L|Priscila|Dorcas|Febe
+¿A quién se llevó Dios sin que muriera, porque caminaba con él?|A Enoc|Génesis 5:24|Fue el padre de Matusalén|A Set|A Noé|A Lamec
+¿Quién fue la esposa de Isaac?|Rebeca|Génesis 24:67|Les dio de beber a unos camellos|Raquel|Lea|Sara
+¿Por qué mujer trabajó Jacob catorce años?|Por Raquel|Génesis 29:20-30|Era la hermana menor de Lea|Por Rebeca|Por Dina|Por Séfora
+¿Quién era el suegro de Moisés?|Jetro|Éxodo 18:1|Era sacerdote de Madián|Labán|Balaam|Booz
+¿Qué espía confió en Dios junto con Josué?|Caleb|Números 14:6-8|A los 85 años todavía tenía fuerzas|Datán|Coré|Acán
+¿Qué mujer venció al general Sísara?|Jael|Jueces 4:21|Usó una estaca|Débora|Dalila|Rahab
+¿Quién era la suegra de Rut?|Noemí|Rut 1:3-4|Volvió viuda a Belén|Orfa|Ana|Elisabet
+¿Quién ungió a David cuando todavía era un muchacho?|Samuel|1 Samuel 16:13|De niño había oído la voz de Dios|Natán|Saúl|Elías
+¿Qué hijo de Jonatán comía siempre a la mesa de David?|Mefiboset|2 Samuel 9:6-13|Tenía lisiados los pies|Absalón|Siba|Joab
+¿Qué reina quiso matar a Elías?|Jezabel|1 Reyes 19:1-2|Era la esposa de Acab|Atalía|Vasti|Ester
+¿Qué rey empezó a reinar a los ocho años?|Josías|2 Reyes 22:1|En su tiempo hallaron el libro de la ley|Ezequías|Manasés|Salomón
+¿Quién quiso destruir a todos los judíos en tiempos de Ester?|Amán|Ester 3:5-6|Terminó en la horca que había preparado para otro|Mardoqueo|Asuero|Sanbalat
+¿Quién quedó mudo hasta que nació Juan el Bautista?|Zacarías|Lucas 1:20|Era sacerdote y esposo de Elisabet|Simeón|José|Nicodemo
+¿Qué apóstol cobraba impuestos antes de seguir a Jesús?|Mateo|Mateo 9:9|También lo llamaban Leví|Pedro|Tomás|Felipe
+¿Quién ocupó el lugar de Judas entre los doce?|Matías|Hechos 1:26|Lo eligieron por sorteo|Bernabé|Silas|Esteban`},
+{n:'Lugares',t:'#fff',c:'#1c63a8',f:'#a9dcf5',i:'<path d="M2 46L19 12l9 17 5-8 15 25z"/><circle cx="39" cy="11" r="6"/>',q:`
+¿En qué jardín puso Dios a Adán?|En el Edén|Génesis 2:15|Tenía un árbol del que no debían comer|En Getsemaní|En Gosén|En Betel
+¿En qué montes se detuvo el arca de Noé?|En los montes de Ararat|Génesis 8:4|Su nombre se repite casi igual: ara… rat|En el Sinaí|En el Carmelo|En el Líbano
+¿De qué ciudad de los caldeos salió Abram con su padre?|De Ur|Génesis 11:31|Tiene solo dos letras|De Nínive|De Damasco|De Jericó
+¿Qué ciudad fue destruida junto con Gomorra?|Sodoma|Génesis 19:24-25|Ahí vivía Lot|Babel|Jericó|Hai
+¿Dónde soñó Jacob con una escalera que llegaba al cielo?|En Betel|Génesis 28:12-19|Su nombre significa «casa de Dios»|En Hebrón|En Siquem|En Belén
+¿A qué país fue llevado José cuando lo vendieron?|A Egipto|Génesis 37:36|Lo gobernaba un faraón|A Siria|A Babilonia|A Moab
+¿Qué mar se abrió para que pasara Israel?|El mar Rojo|Éxodo 13:18 y 14:21|Tiene nombre de color|El mar de Galilea|El mar Muerto|El mar Mediterráneo
+¿En qué monte recibió Moisés los mandamientos?|En el Sinaí|Éxodo 19:20|También se lo llama Horeb|En el Tabor|En el Carmelo|En el Hermón
+¿Qué ciudad perdió sus muros al sonar las bocinas?|Jericó|Josué 6:20|Israel la rodeó durante siete días|Hai|Gaza|Samaria
+¿Desde qué monte vio Moisés la tierra prometida?|Desde el monte Nebo|Deuteronomio 34:1|Tiene cuatro letras|Desde el Sinaí|Desde el Tabor|Desde el Gilboa
+¿En qué valle pelearon David y Goliat?|En el valle de Ela|1 Samuel 17:2|Su nombre tiene tres letras|En el valle de Acor|En el valle de Josafat|En el valle de Hinom
+¿De qué ciudad era Goliat?|De Gat|1 Samuel 17:4|Era una ciudad filistea de tres letras|De Gaza|De Ascalón|De Asdod
+¿De qué tierra era Rut?|De Moab|Rut 1:4|Estaba al este del mar Muerto|De Edom|De Egipto|De Siria
+¿A qué ciudad tenía que ir a predicar Jonás?|A Nínive|Jonás 1:2|Era una gran ciudad de los asirios|A Tarsis|A Babilonia|A Tiro
+¿A qué ciudad fue llevado cautivo el joven Daniel?|A Babilonia|Daniel 1:1-6|Su rey era Nabucodonosor|A Nínive|A Menfis|A Damasco
+¿En qué ciudad nació Jesús?|En Belén|Mateo 2:1|También era la ciudad de David|En Nazaret|En Jerusalén|En Caná
+¿En qué ciudad creció Jesús?|En Nazaret|Lucas 2:39-40|Por eso lo llamaban «el nazareno»|En Belén|En Betania|En Jericó
+¿En qué río fue bautizado Jesús?|En el Jordán|Mateo 3:13|Desemboca en el mar Muerto|En el Nilo|En el Éufrates|En el Tigris
+¿Dónde convirtió Jesús el agua en vino?|En Caná de Galilea|Juan 2:1-11|Fue durante una boda|En Betsaida|En Naín|En Betania
+¿Cerca de qué ciudad habló Jesús con la samaritana junto al pozo?|Sicar|Juan 4:5-7|Empieza con S y tiene cinco letras|Capernaúm|Naín|Betsaida
+¿En qué aldea vivían Marta, María y Lázaro?|En Betania|Juan 11:1|Quedaba muy cerca de Jerusalén|En Betsaida|En Emaús|En Caná
+¿En qué ciudad un centurión le pidió a Jesús que sanara a su siervo?|En Capernaúm|Mateo 8:5-6|Estaba a orillas del mar de Galilea|En Jerusalén|En Tiro|En Cesarea
+¿En qué lugar oró Jesús antes de que lo arrestaran?|En Getsemaní|Mateo 26:36|Era un huerto cerca del monte de los Olivos|En el templo|En Betania|En el Sinaí
+¿Cómo se llamaba el lugar donde crucificaron a Jesús?|Gólgota|Mateo 27:33|Significa «lugar de la Calavera»|Gábata|Getsemaní|Betesda
+¿Hacia qué aldea iban dos discípulos cuando Jesús resucitado se les acercó?|Hacia Emaús|Lucas 24:13-15|Lo reconocieron al partir el pan|Hacia Betania|Hacia Jericó|Hacia Caná
+¿A qué ciudad iba Saulo cuando lo rodeó una luz del cielo?|A Damasco|Hechos 9:3|Hoy es la capital de Siria|A Antioquía|A Roma|A Tarso
+¿Dónde llamaron «cristianos» a los discípulos por primera vez?|En Antioquía|Hechos 11:26|Bernabé y Saulo enseñaron allí un año|En Roma|En Jerusalén|En Éfeso
+¿A qué isla llegó Pablo después del naufragio?|A Malta|Hechos 28:1|Ahí lo mordió una víbora y no le pasó nada|A Chipre|A Creta|A Patmos
+¿En qué isla estaba Juan cuando recibió el Apocalipsis?|En Patmos|Apocalipsis 1:9|Empieza con P|En Malta|En Creta|En Chipre
+¿En qué ciudad habló Pablo sobre el altar «al dios no conocido»?|En Atenas|Hechos 17:22-23|Hoy es la capital de Grecia|En Corinto|En Éfeso|En Roma
+¿En qué ciudad quisieron hacer una torre hasta el cielo?|En Babel|Génesis 11:4-9|Ahí Dios confundió los idiomas|En Ur|En Sodoma|En Nínive
+¿En qué región de Egipto vivió la familia de José?|En Gosén|Génesis 47:27|Empieza con G|En Madián|En Canaán|En Moab
+¿A qué tierra huyó Moisés, donde conoció a su esposa?|A Madián|Éxodo 2:15-21|Ahí vivía su suegro, Jetro|A Moab|A Edom|A Canaán
+¿De dónde trajeron los espías un racimo enorme de uvas?|Del valle de Escol|Números 13:23|Empieza con E y termina con L|Del valle de Ela|De Jericó|Del monte Nebo
+¿Qué río se detuvo para que Israel entrara a Canaán?|El Jordán|Josué 3:15-17|En ese río bautizaba Juan|El Nilo|El Éufrates|El Tigris
+¿En qué ciudad ungieron a David rey de Judá?|En Hebrón|2 Samuel 2:1-4|Cerca de ahí estaba enterrado Abraham|En Gaza|En Betel|En Siquem
+¿En qué ciudad construyó Salomón el templo?|En Jerusalén|2 Crónicas 3:1|Era la capital del reino|En Belén|En Samaria|En Jericó
+¿De dónde trajeron los cedros para el templo?|Del Líbano|1 Reyes 5:6|Hoy tiene un cedro en su bandera|De Egipto|De Persia|De Moab
+¿Junto a qué arroyo se escondió Elías?|Junto a Querit|1 Reyes 17:3|Empieza con Q|Junto a Cisón|Junto a Cedrón|Junto a Jaboc
+¿A qué país escaparon José y María con el niño Jesús?|A Egipto|Mateo 2:13-14|Es famoso por sus pirámides|A Siria|A Grecia|A Persia
+¿En qué mar calmó Jesús una tormenta?|En el mar de Galilea|Marcos 4:1 y 4:35-39|Ahí pescaban Pedro y sus amigos|En el mar Rojo|En el mar Muerto|En el Mediterráneo
+¿En qué ciudad resucitó Jesús al hijo de una viuda?|En Naín|Lucas 7:11-15|Tiene cuatro letras|En Caná|En Sicar|En Jope
+¿En qué estanque sanó Jesús a un enfermo de 38 años?|En Betesda|Juan 5:2-9|Tenía cinco pórticos y empieza con B|En Siloé|En Querit|En Gabaón
+¿En qué estanque se lavó el ciego y volvió viendo?|En Siloé|Juan 9:7|Su nombre significa «Enviado»|En Betesda|En Hebrón|En Samaria
+¿De qué ciudad era el apóstol Pablo?|De Tarso|Hechos 21:39|Estaba en la región de Cilicia|De Damasco|De Corinto|De Éfeso
+¿En qué ciudad se quedó Abram con su padre antes de ir a Canaán?|En Harán|Génesis 11:31|Empieza con H y tiene cinco letras|En Hebrón|En Hai|En Damasco
+¿En qué cueva sepultó Abraham a Sara?|En Macpela|Génesis 23:19|Se la compró a Efrón|En Adulam|En Horeb|En Betel
+¿Cómo llamó Jacob al lugar donde luchó toda la noche?|Peniel|Génesis 32:24-30|Significa «el rostro de Dios»|Betel|Siquem|Gosén
+¿Dónde encontró Israel aguas amargas?|En Mara|Éxodo 15:23|Significa «amargura»|En Elim|En Refidim|En Cades
+¿Qué ciudad derrotó a Israel por culpa de Acán?|Hai|Josué 7:4-5|Tiene tres letras|Jericó|Gabaón|Gaza
+¿De qué ciudad arrancó Sansón las puertas?|De Gaza|Jueces 16:1-3|Era filistea y todavía existe|De Gat|De Asdod|De Jericó
+¿En qué cueva se escondió David de Saúl?|En Adulam|1 Samuel 22:1|Ahí se le juntaron unos cuatrocientos hombres|En Macpela|En Querit|En Betania
+¿En qué monte murió Saúl?|En Gilboa|1 Samuel 31:1-6|Empieza con G|En el Carmelo|En el Nebo|En el Tabor
+¿Qué ciudad fue capital del reino del norte, Israel?|Samaria|1 Reyes 16:24|De su nombre viene la palabra «samaritano»|Jerusalén|Hebrón|Belén
+¿En qué ciudad del rey Asuero vivía Ester?|En Susa|Ester 2:5-8|Tiene cuatro letras|En Babilonia|En Nínive|En Menfis
+¿Junto a qué río tuvo visiones Ezequiel?|Quebar|Ezequiel 1:1|Estaba en tierra de los caldeos|El Nilo|El Jordán|El Tigris
+¿De qué ciudad eran Pedro, Andrés y Felipe?|De Betsaida|Juan 1:44|Estaba junto al mar de Galilea|De Nazaret|De Betania|De Naín
+¿En qué puerto tomó Jonás el barco para huir?|En Jope|Jonás 1:3|Tiene cuatro letras|En Tiro|En Sidón|En Cesarea
+¿En qué ciudad vivía el centurión Cornelio?|En Cesarea|Hechos 10:1|Su nombre recuerda al César|En Jope|En Damasco|En Roma
+¿En qué ciudad está preso Pablo al terminar el libro de Hechos?|En Roma|Hechos 28:16|Era la capital del imperio|En Atenas|En Corinto|En Éfeso`},
+{n:'Naturaleza y objetos',t:'#fff',c:'#c93a28',f:'#d6f0c4',i:'<path d="M25 48V24M25 34Q4 34 6 12q20 0 19 22zM25 28Q24 6 45 4q2 24-20 24z" stroke="#fff" stroke-width="4"/>',q:`
+¿Qué creó Dios el primer día?|La luz|Génesis 1:3-5|Sin ella no podrías ver este naipe|El mar|Las plantas|Los animales
+¿Con qué se hicieron ropa Adán y Eva?|Con hojas de higuera|Génesis 3:7|Son hojas de un árbol de frutos dulces|Con hojas de parra|Con lana|Con hojas de palmera
+¿Qué ave volvió al arca con una hoja de olivo?|Una paloma|Génesis 8:11|Hoy es símbolo de la paz|Un cuervo|Un águila|Una golondrina
+¿Qué señal puso Dios en las nubes para su pacto con Noé?|El arcoíris|Génesis 9:13|Tiene muchos colores|Una estrella|Un relámpago|La luna
+¿En qué se convirtió la mujer de Lot?|En una estatua de sal|Génesis 19:26|Está en todas las cocinas|En piedra|En ceniza|En polvo
+¿Qué animal ofreció Abraham en lugar de Isaac?|Un carnero|Génesis 22:13|Estaba trabado por los cuernos en un arbusto|Un becerro|Una paloma|Un camello
+¿Por qué comida vendió Esaú su primogenitura?|Por un guiso de lentejas|Génesis 25:30-34|Son legumbres chiquitas y redondas|Por un cordero asado|Por higos|Por un pescado
+¿Qué planta ardía sin quemarse cuando Dios llamó a Moisés?|Una zarza|Éxodo 3:2|Es un arbusto con espinas|Una higuera|Un cedro|Una vid
+¿En qué se convirtió el agua del Nilo en la primera plaga?|En sangre|Éxodo 7:20|Es roja|En barro|En vino|En hielo
+¿Cómo se llamaba el pan que Dios enviaba en el desierto?|Maná|Éxodo 16:31|Su sabor era como de hojuelas con miel|Levadura|Mirra|Cebada
+¿Qué animal de oro fabricó Israel al pie del monte?|Un becerro|Éxodo 32:4|Es la cría de la vaca|Un león|Un águila|Un cordero
+¿Qué animal le habló a Balaam?|Su burra (asna)|Números 22:28|Había visto un ángel en el camino|Su camello|Su perro|Una serpiente
+¿De qué insecto debe aprender el perezoso, según Proverbios?|De la hormiga|Proverbios 6:6-8|Junta comida en el verano|De la abeja|De la langosta|De la mariposa
+¿Con qué derribó David a Goliat?|Con una honda y una piedra|1 Samuel 17:49-50|Las piedras las juntó en un arroyo|Con una lanza|Con un arco|Con un martillo
+¿Qué instrumento tocaba David para calmar a Saúl?|El arpa|1 Samuel 16:23|Tiene cuerdas|La trompeta|El pandero|La flauta
+¿Qué aves le llevaban comida a Elías?|Cuervos|1 Reyes 17:6|Son negros|Palomas|Águilas|Codornices
+¿En qué subió Elías al cielo?|En un torbellino|2 Reyes 2:11|Es un viento que gira con mucha fuerza|En una nube|En un rayo|En un águila
+¿Qué se multiplicó en las vasijas de la viuda que ayudó Eliseo?|El aceite|2 Reyes 4:2-6|Sale de las aceitunas|El vino|La leche|La miel
+¿Con qué hueso peleó Sansón contra los filisteos?|Con una quijada de asno|Jueces 15:15|Es parte de la cabeza de un animal de carga|Con un cuerno de buey|Con una costilla de león|Con un colmillo
+¿Qué tragó a Jonás?|Un gran pez|Jonás 1:17|Estuvo adentro tres días y tres noches|Un cocodrilo|Una serpiente|Un león
+Los sabios le llevaron a Jesús oro, incienso y…|Mirra|Mateo 2:11|Es una resina perfumada que empieza con M|Plata|Miel|Lino
+¿Dónde acostó María a Jesús recién nacido?|En un pesebre|Lucas 2:7|Ahí comen los animales|En una canasta|En una cuna de oro|En una barca
+¿Con qué alimentó Jesús a unos cinco mil hombres?|Cinco panes y dos peces|Juan 6:9-11|Eran de un muchacho; en total, siete cosas|Siete panes y un cordero|Doce panes|Tres panes y tres peces
+¿Con qué semilla pequeñita comparó Jesús el reino de los cielos?|Con la de mostaza|Mateo 13:31-32|También es un condimento amarillo|Con la de trigo|Con la de uva|Con la de cebada
+¿A qué árbol se subió Zaqueo?|A un sicómoro|Lucas 19:4|Empieza con S|A un olivo|A una palmera|A un cedro
+¿En qué animal entró Jesús a Jerusalén?|En un burrito|Juan 12:14-15|Era joven y nadie lo había montado|En un caballo|En un camello|En un buey
+¿De qué era la corona que le pusieron a Jesús los soldados?|De espinas|Mateo 27:29|Pinchan|De laureles|De oro|De olivo
+¿Qué animal cantó después de que Pedro negó a Jesús?|Un gallo|Mateo 26:74|Canta a la mañana|Un cuervo|Una paloma|Un búho
+¿Qué puso Jesús en los ojos del ciego de nacimiento?|Barro|Juan 9:6|Se hace con tierra y humedad|Aceite|Vino|Miel
+En la armadura de Dios, ¿qué pieza es la palabra de Dios?|La espada|Efesios 6:17|Es la pieza que sirve para atacar|El escudo|El casco|El cinturón
+¿Con qué formó Dios al primer hombre?|Con polvo de la tierra|Génesis 2:7|Está debajo de tus pies|Con una costilla|Con agua|Con madera
+¿Qué animal engañó a Eva?|La serpiente|Génesis 3:1-4|Se arrastra|El león|El zorro|El cuervo
+¿Qué ave soltó Noé antes que a la paloma?|Un cuervo|Génesis 8:7|Es de color negro|Un águila|Una gaviota|Un búho
+¿Qué le regaló Jacob a su hijo José?|Una túnica de colores|Génesis 37:3|Se usa puesta|Un anillo|Un cayado|Una espada
+¿En qué escondieron al bebé Moisés en el río?|En una canasta|Éxodo 2:3|Estaba hecha de juncos y flotaba|En una tinaja|En un barco|En un cofre de oro
+¿En qué se convirtió la vara de Moisés?|En una serpiente|Éxodo 4:3|Moisés salió corriendo al verla|En una espada|En una rama|En una paloma
+¿Qué animales se metieron hasta en los hornos de Egipto?|Las ranas|Éxodo 8:3|Saltan y viven cerca del agua|Los ratones|Las langostas|Las serpientes
+¿Dónde estaban escritos los diez mandamientos?|En tablas de piedra|Éxodo 31:18|Eran duras y pesadas|En un pergamino|En cuero|En una pared
+¿Dónde se guardaron las tablas de la ley?|En el arca del pacto|Deuteronomio 10:5|Tenía dos querubines encima|En una cueva|En el altar|En una vasija
+¿Qué encontró Sansón dentro del león muerto?|Abejas y miel|Jueces 14:8|Es algo dulce|Monedas de oro|Una espada|Agua
+¿Qué puso Gedeón en el suelo para pedir una señal?|Un vellón de lana|Jueces 6:37|Sale de las ovejas|Su espada|Una lámpara|Una piedra
+¿Qué guio a los sabios hasta Jesús?|Una estrella|Mateo 2:9|Brilla en el cielo|Una nube|Una paloma|Un mapa
+¿De qué estaba hecha la ropa de Juan el Bautista?|De pelo de camello|Mateo 3:4|De un animal con joroba|De seda|De lino|De piel de oso
+¿Qué árbol se secó cuando Jesús le habló?|Una higuera|Mateo 21:19|Tenía hojas, pero no fruto|Un olivo|Una palmera|Un cedro
+¿Dónde encontró Pedro la moneda para el impuesto?|En la boca de un pez|Mateo 17:27|Tuvo que tirar el anzuelo|En un pozo|En su barca|En el camino
+¿De qué formó Dios a Eva?|De una costilla|Génesis 2:21-22|Es un hueso del pecho|De una flor|De agua|De una piedra
+¿De qué material era el arca de Noé?|De madera|Génesis 6:14|Sale de los árboles|De bronce|De piedra|De cuero
+¿Qué animales flacos vio el faraón en su sueño?|Vacas|Génesis 41:3|Dan leche|Ovejas|Camellos|Caballos
+¿Qué mandó poner José en la bolsa de Benjamín?|Una copa de plata|Génesis 44:2|Sirve para beber|Un anillo|Una espada|Una corona
+¿Con qué marcaron las puertas en la primera Pascua?|Con sangre de cordero|Éxodo 12:5-7|Era de un animal sin defecto|Con aceite|Con barro|Con vino
+¿Qué guiaba a Israel de día por el desierto?|Una columna de nube|Éxodo 13:21|De noche era de fuego|Una estrella|Un águila|Un arcoíris
+¿De dónde salió agua cuando Moisés golpeó con su vara?|De una roca|Éxodo 17:6|Es muy dura|De un árbol|De la arena|De una vasija
+¿Qué aves mandó Dios para que Israel comiera carne?|Codornices|Éxodo 16:13|Son chiquitas y empiezan con C|Palomas|Cuervos|Gallinas
+¿Qué hizo Moisés para que se sanaran los mordidos por serpientes?|Una serpiente de bronce|Números 21:9|Tenía la forma del animal que los mordía|Un altar de piedra|Una medicina|Una vara de oro
+¿Qué tocaban los sacerdotes alrededor de Jericó?|Bocinas (trompetas)|Josué 6:4|Se tocan soplando|Arpas|Tambores|Campanas
+¿Qué no debía cortarse Sansón?|El pelo|Jueces 16:17|Crece en la cabeza|Las uñas|La túnica|El cinturón
+¿Qué herramienta hizo flotar Eliseo?|Un hacha|2 Reyes 6:5-6|Sirve para cortar árboles|Un martillo|Una pala|Un arado
+¿De qué eran los pies de la estatua que soñó Nabucodonosor?|De hierro y barro|Daniel 2:33|Un metal mezclado con algo que se rompe|De oro|De plata|De madera
+¿Qué hay que sacarse del ojo antes de sacar la paja ajena?|La viga|Mateo 7:5|Es un madero grande|La venda|La arena|Una piedra
+Es más fácil que un camello pase por el ojo de una…|Aguja|Mateo 19:24|Se usa para coser|Cerradura|Red|Puerta`},
+{n:'Generales',t:'#fff',c:'#8a4a9e',f:'#e3c8f2',i:'<path d="M8 6h28a6 6 0 0 1 6 6v32H14a6 6 0 0 1-6-6z"/><path d="M16 17h18M16 26h18M16 35h11" stroke="#8a4a9e" stroke-width="4"/>',q:`
+¿Qué día descansó Dios después de crear todo?|El séptimo|Génesis 2:2|Es uno más que seis|El sexto|El décimo|El tercero
+¿Cuánto tiempo llovió en el diluvio?|40 días y 40 noches|Génesis 7:12|El mismo número que los años de Israel en el desierto|7 días|12 días|100 días
+¿Cuántos hijos varones tuvo Jacob?|Doce|Génesis 35:22-26|Tantos como las tribus de Israel|Siete|Diez|Tres
+¿Cuántas plagas cayeron sobre Egipto?|Diez|Éxodo 7 al 12|Tantas como los dedos de las manos|Siete|Doce|Cinco
+¿Cuántos años anduvo Israel por el desierto?|Cuarenta|Números 14:33-34|Un año por cada día que exploraron los espías|Veinte|Setenta|Doce
+¿Cuántas vueltas dio Israel a Jericó el último día?|Siete|Josué 6:15|También fueron siete los sacerdotes con bocinas|Una|Tres|Doce
+¿Qué le pidió Salomón a Dios?|Sabiduría para gobernar|1 Reyes 3:9-12|No pidió plata ni larga vida|Riquezas|Un ejército|Muchos años de vida
+¿Cuántos amigos de Daniel fueron echados al horno de fuego?|Tres|Daniel 3:23|Sadrac, Mesac y…|Dos|Cuatro|Siete
+¿Qué salmo empieza diciendo que el Señor es mi pastor?|El Salmo 23|Salmos, entre el 20 y el 25|Sus dos cifras suman cinco|El Salmo 1|El Salmo 91|El Salmo 119
+¿Cuál es el primer libro de la Biblia?|Génesis|La primera página de tu Biblia|Significa origen o comienzo|Éxodo|Mateo|Job
+¿Cuál es el último libro del Antiguo Testamento?|Malaquías|Justo antes de Mateo|Empieza con M|Zacarías|Miqueas|Daniel
+¿Qué libro de la Biblia tiene más capítulos?|Salmos|Más o menos a la mitad de tu Biblia|Son oraciones y canciones|Isaías|Génesis|Jeremías
+¿Cuántos apóstoles eligió Jesús?|Doce|Lucas 6:13|Tantos como los meses del año|Diez|Siete|Setenta
+¿Cuántos días ayunó Jesús en el desierto?|Cuarenta|Mateo 4:2|Más de un mes|Tres|Siete|Veinte
+¿A qué se dedicaban Pedro y Andrés?|Eran pescadores|Mateo 4:18|Trabajaban con redes|Eran pastores|Eran carpinteros|Eran albañiles
+¿Cuál era el oficio de José, el esposo de María?|Carpintero|Mateo 13:55|Trabajaba con sus manos y con herramientas|Pastor|Pescador|Herrero
+¿Cuántas canastas sobraron cuando comieron los cinco mil?|Doce|Mateo 14:20|Una por cada apóstol|Siete|Cinco|Ninguna
+¿Cuántas veces negó Pedro a Jesús?|Tres|Lucas 22:61|Más de dos, menos de cuatro|Una|Siete|Dos
+¿Cuántas veces dijo Jesús que hay que perdonar?|Setenta veces siete|Mateo 18:21-22|Pedro había propuesto hasta siete|Siete|Doce|Cien
+¿Cuál es el mandamiento más importante, según Jesús?|Amar a Dios con todo el corazón|Mateo 22:37-38|El segundo se parece y habla del prójimo|No robar|Honrar a los padres|No mentir
+¿Qué les hizo Jesús a los discípulos en la última cena, con agua y toalla?|Les lavó los pies|Juan 13:5|Pedro al principio no quería|Les lavó las manos|Los bautizó|Les lavó la ropa
+¿Qué día resucitó Jesús?|Al tercer día|Lucas 24:46|Tantos como los días de Jonás en el pez|Al séptimo día|Al otro día|A los cuarenta días
+¿En qué fiesta vino el Espíritu Santo sobre los discípulos?|En Pentecostés|Hechos 2:1-4|Se celebra unos cincuenta días después de la Pascua|En la Pascua|En los Tabernáculos|En Purim
+¿Qué profesión tenía Lucas?|Médico|Colosenses 4:14|Cuidaba enfermos|Escriba|Abogado|Soldado
+¿Con qué oficio se ganaba la vida Pablo?|Hacía tiendas (carpas)|Hechos 18:3|Aquila y Priscila hacían lo mismo|Era pescador|Era carpintero|Era alfarero
+Fe, esperanza y amor: ¿cuál es el mayor?|El amor|1 Corintios 13:13|Todo ese capítulo habla de él|La fe|La esperanza|Los tres son iguales
+¿Cuántos leprosos sanó Jesús, si uno solo volvió a dar gracias?|Diez|Lucas 17:12-17|Los otros nueve no volvieron|Siete|Doce|Tres
+En la parábola, ¿cuántas ovejas dejó el pastor para buscar a la perdida?|Noventa y nueve|Lucas 15:4|En total tenía cien|Cincuenta|Doce|Cuarenta
+En la parábola, ¿quién ayudó al hombre herido en el camino?|Un samaritano|Lucas 10:33-34|Venía de una región que los judíos no querían|Un sacerdote|Un levita|Un soldado
+¿A cuántas iglesias de Asia se dirige el Apocalipsis?|A siete|Apocalipsis 1:11|Tantas como los días de la semana|A tres|A diez|A doce
+¿Cuántos años vivió Matusalén?|969|Génesis 5:27|Casi mil|120|500|777
+¿Cuántas personas se salvaron en el arca?|Ocho|1 Pedro 3:20|Cuatro matrimonios|Cuatro|Siete|Doce
+¿Cuántos mandamientos había en las tablas?|Diez|Deuteronomio 4:13|Uno por cada dedo de las manos|Siete|Doce|Cinco
+¿A qué edad murió Moisés?|A los 120 años|Deuteronomio 34:7|Más de cien, menos de ciento cincuenta|A los 80 años|A los 99 años|A los 175 años
+¿Cuántos espías mandó Moisés a Canaán?|Doce|Números 13:1-16|Uno por cada tribu|Dos|Siete|Diez
+¿Cuántas piedras eligió David para enfrentar a Goliat?|Cinco|1 Samuel 17:40|Como los dedos de una mano|Una|Tres|Siete
+¿Cuánto tiempo estuvo Jonás en el pez?|Tres días y tres noches|Jonás 1:17|Menos de una semana|Un día|Siete días|Cuarenta días
+¿Cuántas veces por día oraba Daniel?|Tres|Daniel 6:10|Más de dos, menos de cuatro|Una|Cinco|Siete
+¿En cuántos días terminó Nehemías los muros?|En 52|Nehemías 6:15|Tantos como las semanas del año|En 7|En 40|En 100
+¿Qué edad tenía Jesús cuando lo hallaron entre los maestros del templo?|Doce años|Lucas 2:42-46|Uno más que once|Siete años|Dieciocho años|Treinta años
+¿Qué edad tenía Jesús, más o menos, al empezar su ministerio?|Treinta años|Lucas 3:23|Tres décadas|Veinte años|Cuarenta años|Cincuenta años
+¿Qué oración les enseñó Jesús a sus discípulos?|El Padre nuestro|Mateo 6:9-13|Se llama como sus dos primeras palabras|El Salmo 23|El Salmo 91|El canto de María
+¿Cuántos libros tiene el Nuevo Testamento?|27|El índice de tu Biblia|Tres veces nueve|12|39|66
+¿Qué hizo el padre cuando volvió el hijo pródigo?|Le hizo una fiesta|Lucas 15:22-24|Mandó preparar el becerro gordo|Lo echó|Le cobró la deuda|Lo mandó a cuidar cerdos
+¿Cuántas personas se bautizaron el día de Pentecostés?|Unas tres mil|Hechos 2:41|Es un número de cuatro cifras|Unas doce|Unas ciento veinte|Unas quinientas
+¿Cuántos libros tiene la Biblia Reina-Valera?|66|El índice de tu Biblia|Es el mismo número dos veces|27|39|50
+¿Con qué frase empieza la Biblia?|En el principio|Génesis 1:1|El evangelio de Juan empieza igual|Bendito sea el Señor|En aquel tiempo|Oye, Israel
+¿Cuántos hijos tuvo Noé?|Tres|Génesis 6:10|Sem, Cam y…|Dos|Siete|Doce
+¿Qué edad tenía Abraham cuando nació Isaac?|Cien años|Génesis 21:5|Tiene tres cifras|Setenta y cinco años|Noventa años|Ochenta años
+¿Por cuántas piezas de plata vendieron a José?|Por veinte|Génesis 37:28|Diez menos que por Jesús|Por treinta|Por cien|Por cuarenta
+¿Qué mandamiento promete larga vida a quien lo cumple?|Honrar a los padres|Éxodo 20:12|Tiene que ver con la familia|No robar|No mentir|No codiciar
+¿Qué hacía el niño Samuel cuando Dios lo llamó?|Dormía|1 Samuel 3:3-4|Era de noche|Comía|Pescaba|Cantaba
+¿Cuántos profetas de Baal enfrentó Elías?|450|1 Reyes 18:22|Cincuenta menos que quinientos|100|300|70
+¿Cuál es el salmo más largo?|El 119|Salmos, después del 118|Tiene tres cifras y empieza con uno|El 23|El 91|El 150
+¿De qué rey son la mayoría de los Proverbios?|De Salomón|Proverbios 1:1|Era hijo de David|De Saúl|De Josías|De Ezequías
+¿Cuántos evangelios hay en la Biblia?|Cuatro|El índice de tu Biblia|Mateo, Marcos…|Tres|Siete|Doce
+Jesús dijo: no solo de… vivirá el hombre|Pan|Mateo 4:4|Se hornea|Agua|Oro|Carne
+En la parábola, ¿sobre qué construyó su casa el hombre prudente?|Sobre la roca|Mateo 7:24|Es lo contrario de la arena|Sobre un monte|Sobre madera|Sobre el río
+En la parábola de las diez vírgenes, ¿cuántas eran insensatas?|Cinco|Mateo 25:2|Era la mitad|Tres|Siete|Dos
+¿Con qué palabra termina la Biblia?|Amén|Apocalipsis 22:21|La decimos al terminar de orar|Aleluya|Hosanna|Paz`}];
+CAT.forEach(c=>c.q=c.q.trim().split('\n').map(l=>l.split('|')));
+const COM={
+ayuda:['Solidaridad','Cuando otro no sabe la respuesta, tirala para ayudarlo: le mandás una sugerencia y, si acierta, los dos ganan una carta.','Se juega mientras responde otro, si la carta no es tuya.'],
+alpiste:['Alpiste, perdiste','Cuando otro responde mal, te quedás con esa carta.','Se juega apenas otro jugador falla.'],
+sopla:['Sopladita','Antes de que otro responda, contestás en su lugar y, si acertás, la carta es tuya.','Se juega mientras responde otro, si la carta no es tuya.'],
+vale2:['Vale 2','Cuando acertás, te llevás dos cartas en lugar de una. Vos elegís de dónde sale la segunda.','Se juega apenas acertás.'],
+investiga:['Investiga','Ves la cita y tenés 5 minutos para buscar en tu Biblia, sin perder puntos.','Se juega cuando te toca responder.'],
+otra:['Otra oportunidad','Dejás esta pregunta y elegís otra de la misma carta.','Se juega cuando te toca responder.']};
+const OC=COM;
+const AY={rollo:['Rollo','la cita',3,'rollo'],pista:['Chispa','una pista',2,'lampara'],op:['Enredo','opciones',1,'zorro']};
+const $=i=>document.getElementById(i),CL='naipes-del-camino';
+const esc=s=>String(s).replace(/[&<>"']/g,m=>'&#'+m.charCodeAt(0)+';');
+const mez=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// Naipes 0-39: primeras 30 preguntas de cada tema (10 por tema). Naipes 40-59 y 60-79: dos tandas de 15 preguntas más por tema.
+const TOT=80,cat=k=>CAT[k<40?k/10|0:(k-40)/5%4|0],base=k=>k<40?k%10*3:30+15*((k-40)/20|0)+(k-40)%5*3,preg=()=>cat(S.naipe).q[base(S.naipe)+S.q];
+const AV=['oveja','león','paloma','pez','camello','burrito'],VIS="naipes-vistos",MUD="naipes-mudo";
+const ava=i=>`<svg class="av" viewBox="0 0 100 100" aria-hidden="true"><use href="#a${i}"/></svg>`;
+const deJ=i=>ava(S.jug[i].av??i%6);
+const ico=c=>`<svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#e${CAT.indexOf(c)}"/></svg>`;
+const mem=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+// Sonidos generados en el momento: [frecuencia, inicio, duración]
+let mudo=!!mem(MUD),ac=null;
+const SON={carta:[[420,0,.05],[620,.05,.06]],bien:[[523,0,.12],[659,.1,.12],[784,.2,.25]],mal:[[260,0,.18],[196,.17,.3]],ayuda:[[700,0,.08],[930,.08,.12]],tic:[[900,0,.04]],fin:[[523,0,.15],[659,.15,.15],[784,.3,.15],[1047,.45,.5]]};
+function sonar(n){if(mudo)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+ for(const [f,i,d] of SON[n]){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}}catch(e){}}
+let musica=mem('naipes-musica')!==false,mt=0,paso=0,prox=0,gm=null;
+const ACO=[[131,196,262,330,392],[98,196,247,294,392],[110,220,262,330,440],[87,175,262,349,440],[131,196,262,330,392],[87,175,220,262,349],[98,196,247,294,349],[131,196,262,330,523]],ORD=[0,2,3,4,3,2,1,2];
+function nota(f,i,v){const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,i);g.gain.linearRampToValueAtTime(v,i+.012);g.gain.exponentialRampToValueAtTime(.0008,i+1.9);o.connect(g).connect(gm);o.start(i);o.stop(i+2)}
+function tocar(){
+ const jugando=!$('online').hidden||!$('mesa').hidden;
+ if(!musica||mudo||!jugando||document.hidden){prox=0;return}
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended'){ac.resume();return}
+  if(!gm){gm=ac.createGain();gm.gain.value=.32;gm.connect(ac.destination)}
+  if(prox<ac.currentTime)prox=ac.currentTime+.1;
+  while(prox<ac.currentTime+.9){const a=ACO[(paso/8|0)%8],k=paso%8;nota(a[ORD[k]],prox,k?.11:.17);if(paso%16===12)nota(a[4]*2,prox+.19,.045);paso++;prox+=.39}}catch(e){}
+}
+setInterval(tocar,350);
+const cambiarSon=q=>{if(q==='son'){mudo=!mudo;mem(MUD,mudo)}else{musica=!musica;mem('naipes-musica',musica);if(musica&&mudo){mudo=false;mem(MUD,false)}}verSon();sonar('ayuda');if(gm)gm.gain.value=musica&&!mudo?.32:0;panelSon()};
+const panelSon=()=>detalle(`<h2>Sonido y música</h2><button data-son="son" aria-pressed="${!mudo}">Sonidos: ${mudo?'apagados':'prendidos'}</button><button data-son="mus" aria-pressed="${musica&&!mudo}">Música: ${musica&&!mudo?'prendida':'apagada'}</button>`);
+function verSon(){document.querySelectorAll('#osonido .ond').forEach(e=>e.style.display=mudo?'none':'');document.querySelectorAll('#osonido .mud').forEach(e=>e.style.display=mudo?'':'none');$('sonido').querySelector('.ond').style.display=mudo?'none':'';$('sonido').querySelector('.mud').style.display=mudo?'':'none';}
+function fiesta(ok,txt){
+ const v=$('fiesta');if(v)v.remove();const d=document.createElement('div');d.id='fiesta';
+ const col=['#ffc93c','#ff6b4a','#2fb4cf','#8fd18a','#e79bc0'];
+ d.innerHTML=(ok?Array.from({length:26},(_,i)=>`<i style="left:${Math.random()*100}%;background:${col[i%5]};animation-delay:${Math.random()*.4}s"></i>`).join(''):'')+`<div>${dib(ok?'lampara':'zorro')}<b>${txt}</b></div>`;
+ document.body.append(d);setTimeout(()=>d.remove(),matchMedia('(prefers-reduced-motion:reduce)').matches?1100:1900);
+}
+const dib=i=>`<svg aria-hidden="true"><use href="#${i}"/></svg>`;
+let S=null,antes=null,nom=['',''],avs=[0,1],girar='',tic=0,tope=0;
+
+const leer=()=>{try{const g=JSON.parse(localStorage.getItem(CL));if(g){g.jug.forEach(j=>j.com=j.com.filter(c=>COM[c]));if(g.ef)g.ef=g.ef.filter(c=>COM[c]);g.resp??=null;g.ayu??=null}return g}catch(e){return null}};
+const guardar=()=>{try{S?localStorage.setItem(CL,JSON.stringify(S)):localStorage.removeItem(CL)}catch(e){}};
+const vale=()=>Math.min(5,...S.ay.map(a=>AY[a][2]));
+const rs=()=>S.resp??S.t; // quién responde (cambia con Sopladita)
+const extra=()=>0;
+const total=j=>j.pts+j.pila;
+
+function nombres(){
+ $('nombres').innerHTML=nom.map((n,i)=>`<div><button class="eleg" data-v="${i}" aria-label="Cambiar avatar, ahora ${AV[avs[i]]}">${ava(avs[i])}</button><input id="jug${i}" data-i="${i}" maxlength="16" autocomplete="off" value="${esc(n)}" placeholder="Jugador ${i+1}" aria-label="Nombre del jugador ${i+1}">${nom.length>2?`<button data-x="${i}" aria-label="Quitar jugador ${i+1}">Quitar</button>`:''}</div>`).join('');
+ $('mas').hidden=nom.length>5;
+}
+function empezar(){
+ // Primero salen los naipes con menos preguntas ya vistas en partidas anteriores.
+ let vis=mem(VIS)||{};if(Object.values(vis).flat().length>TOT*2)vis={};
+ const maz=mez([...Array(TOT).keys()]).sort((a,b)=>(vis[a]||[]).length-(vis[b]||[]).length);
+ S={jug:nom.map((n,i)=>({n:n.trim()||'Jugador '+(i+1),av:avs[i],pts:0,pila:0,racha:0,mejor:0,mano:maz.splice(0,5),com:mez(Object.keys(COM).filter(c=>nom.length>2||(c!=='ayuda'&&c!=='sopla'))).slice(0,2)})),
+ mazo:maz,usadas:vis,mal:[],ronda:1,rondas:+$('rondas').value,reloj:+$('reloj').value,t:0,f:'elegir'};
+ antes=null;limpiar();buscarDer();ver();
+}
+function limpiar(){S.naipe=null;S.q=null;S.ay=[];S.ef=[];S.ops=null;S.res=null;S.toque=null;S.resp=null;S.ayu=null}
+// Compañero de la derecha; si se quedó sin naipes, el siguiente que tenga.
+function buscarDer(){
+ const n=S.jug.length;
+ for(let d=1;d<=n;d++){const k=(S.t+d)%n;if(S.jug[k].mano.length){S.der=k;return}}
+ S.f='fin';
+}
+function parar(){clearInterval(tic);tic=0;tope=0}
+function correr(s){
+ parar();tope=Date.now()+s*1000;let ult=9;
+ const p=()=>{const e=$('tiempo');if(!e)return;e.hidden=false;const r=Math.max(0,Math.ceil((tope-Date.now())/1000));
+  e.textContent=r?(r/60|0)+':'+String(r%60).padStart(2,'0'):'¡Tiempo!';if(r<=5&&r!==ult){ult=r;sonar(r?'tic':'mal')}if(!r)clearInterval(tic)};
+ tic=setInterval(p,250);p();
+}
+function elegirQ(q){
+ S.q=q;S.f='pregunta';const u=S.usadas[S.naipe]||[];S.usadas[S.naipe]=[...u.filter(x=>x!==q),q];mem(VIS,S.usadas);girar='gira';sonar('carta');S.ops=mez([1,4,5,6]);ver();
+ if(S.reloj)correr(S.reloj);
+}
+function libres(k){const u=S.usadas[k]||[];const l=[0,1,2].filter(x=>!u.includes(x));return l.length?l:[0,1,2].filter(x=>x!==S.q)}
+function comodin(c,k){
+ const j=S.jug[k];j.com=j.com.filter(x=>x!==c);S.ef.push(c);sonar('ayuda');
+ if(c==='otra'){S.ay=[];S.f='numero';parar()}
+ if(c==='sopla'){S.resp=k;S.ay=[];S.ayu=null}
+ if(c==='ayuda')S.ayu=k;
+ ver();
+ if(c==='investiga')correr(300);else if(c!=='otra'&&S.reloj)correr(S.reloj);
+}
+function cerrar(ok,con,quien){
+ antes=JSON.stringify(S);parar();
+ const gan=vale()+extra();S.mal=S.mal||[];
+ const j=S.jug[rs()],d=S.jug[S.der];
+ if(con){const u=con==='vale2'?j:S.jug[quien];u.com=u.com.filter(x=>x!==con)}
+ d.mano=d.mano.filter(x=>x!==S.naipe);
+ if(ok){j.pts+=gan;j.pila++;j.racha=(j.racha||0)+1;j.mejor=Math.max(j.mejor||0,j.racha);sonar('bien');fiesta(1,'¡Bien! +'+gan)}
+ else{const p=preg();S.mal.push([p[0],p[1],p[2]]);j.racha=0;sonar('mal');if(con==='alpiste'){S.jug[quien].pila++;fiesta(1,'¡Alpiste, perdiste!<br>'+esc(S.jug[quien].n))}else{fiesta(0,'Será la próxima');S.mazo.push(S.naipe)}}
+ if(ok&&S.ayu!==null){S.jug[S.ayu].pila++;S.mazo.shift()}
+ if(ok&&con==='vale2'){j.pila++;S.mazo.shift()}
+ if(d.mano.length<5&&S.mazo.length)d.mano.push(S.mazo.shift());
+ limpiar();S.f='elegir';
+ if(++S.t===S.jug.length){S.t=0;S.ronda++}
+ if(S.ronda>S.rondas)S.f='fin';else buscarDer();
+ if(S.f==='fin'){setTimeout(()=>sonar('fin'),700);const mx=Math.max(...S.jug.map(total));anotar('u'+Date.now(),S.jug,i=>total(S.jug[i])===mx,false)}
+ ver();
+}
+function ver(){
+ guardar();
+ const jugando=!!S;
+ $('inicio').hidden=jugando;$('mesa').hidden=!jugando;
+ if(!jugando){nombres();$('seguir').hidden=!leer();return}
+ const j=S.jug[S.t],d=S.jug[S.der],fin=S.f==='fin',R=S.jug[rs()];
+ $('ronda').textContent=fin?'Final':`Ronda ${S.ronda} de ${S.rondas}`;
+ $('deshacer').hidden=!antes;
+ $('puntos').hidden=fin;
+ $('puntos').innerHTML=S.jug.map((x,i)=>`<span class="${i===(fin?-1:rs())?'on':''}">${deJ(i)}${esc(x.n)} ${total(x)}</span>`).join('');
+ let h='';
+ if(S.f==='elegir')h=`<div class="quien">${deJ(S.t)}<div><h2>${esc(j.n)}, te toca</h2><p class="sub">Elegí un naipe de ${esc(d.n)}.</p></div></div><div class="mano">${d.mano.map((k,i)=>`<button class="naipe" style="--i:${i}" data-n="${k}" aria-label="Naipe ${i+1}, boca abajo"><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><use href="#dorso"/></svg></button>`).join('')}</div>${j.com.length?`<div class="como"><h3>Tus comodines</h3><div class="mini">${j.com.map(k=>`<p><b>${COM[k][0]}.</b> ${COM[k][1]}</p>`).join('')}</div></div>`:''}`;
+ else if(S.f==='numero'){const c=cat(S.naipe),l=libres(S.naipe);
+  h=`<div class="lee">${deJ(rs())}<p>${esc(R.n)}, ¿qué pregunta querés?</p></div><article class="carta gira" style="--c:${c.c};--t:${c.t}"><header><span>${c.n}</span></header><svg class="escena" viewBox="0 24 100 52" preserveAspectRatio="xMidYMid slice" style="background:${c.f}" aria-hidden="true"><use href="#e${CAT.indexOf(c)}" width="100" height="120"/></svg><div class="cuerpo"><div class="tres">${[0,1,2].map(q=>`<button class="num" data-q="${q}" ${l.includes(q)?'':'disabled'} aria-label="Pregunta ${q+1}">${q+1}</button>`).join('')}</div>${l.length<3?'<p>Las apagadas ya salieron.</p>':''}</div></article>`}
+ else if(!fin){const c=cat(S.naipe),p=preg(),r=S.f==='respuesta',has=a=>S.ay.includes(a);
+  h=`<div class="lee">${deJ(S.der)}<p>${esc(d.n)} lee en voz alta. Responde ${esc(R.n)}${S.ayu!==null?', con ayuda de '+esc(S.jug[S.ayu].n):''}.</p></div><article class="carta ${girar}" style="--c:${c.c};--t:${c.t}"><header><span>${c.n}</span><span>${S.q+1}</span></header><div class="cuerpo"><div class="preg"><svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#e${CAT.indexOf(c)}"/></svg><h3>${p[0]}</h3></div>`;
+  if(has('pista')&&!r)h+=`<p class="dato"><small>Chispa dice</small>${p[3]}</p>`;
+  if((has('rollo')||S.ef.includes('investiga'))&&!r)h+=`<p class="dato"><small>Buscá en</small>${p[2]}</p>`;
+  if(!r){
+   if(has('op'))h+=`<div class="dos">${S.ops.map(o=>`<button class="op" data-o="${o}">${p[o]}</button>`).join('')}</div>`;
+   h+=`<p><span class="vale">Vale ${vale()} ${vale()===1?'punto':'puntos'}${extra()?' + 1 por racha':''}</span></p><p id="tiempo" ${tope?'':'hidden'}></p><div class="tres">${Object.entries(AY).map(([k,a])=>`<button class="ayu ${has(k)?'ya':''}" data-a="${k}" ${has(k)?'disabled':''}>${dib(a[3])}<b>${a[0]}</b>${a[1]} (${a[2]})</button>`).join('')}</div>`;
+   if(!has('op'))h+='<button class="sol" data-r="1">Ya respondió, ver respuesta</button>';
+  }else{
+   h+=`<p class="resp">${p[1]}</p><p>${p[2]}</p>`;
+   if(S.res===null)h+=`<p>¿Acertó ${esc(R.n)}?</p><div class="dos"><button class="si" data-ok="1">Sí, +${vale()+extra()}</button><button class="no" data-ok="0">No</button></div>`;
+   else h+=`<p class="vale">${S.res?`¡Correcto! +${vale()+extra()}`:`Enredo te engañó con «${p[S.toque]}»`}</p><button class="sol" data-ok="${S.res?1:0}">Seguir</button>`;
+   if(S.res!==false&&R.com.includes('vale2'))h+=`<button class="sol" data-ok="1" data-con="vale2" data-k="${rs()}">Acertó y tira Vale 2</button>`;
+   if(S.res!==true)S.jug.forEach((x,i)=>{if(i!==rs()&&x.com.includes('alpiste'))h+=`<button class="no" data-ok="0" data-con="alpiste" data-k="${i}">Falló y ${esc(x.n)} tira Alpiste, perdiste</button>`});
+  }
+  h+='</div></article>';
+  if(!r){
+   if(S.ef.length)h+=`<p class="sub" style="margin-top:18px">En juego: ${S.ef.map(e=>COM[e][0]).join(', ')}</p>`;
+   const l=[];S.jug.forEach((x,i)=>x.com.forEach(k=>{if(i===rs()?k==='investiga'||k==='otra':i!==S.der&&(k==='ayuda'?S.ayu===null:k==='sopla'&&S.resp===null&&S.ayu!==i))l.push(`<button data-c="${k}" data-k="${i}"><b>${esc(x.n)}: ${COM[k][0]}.</b> ${COM[k][1]}</button>`)}));
+   if(l.length)h+=`<div class="como"><h3>Comodines para tirar ahora</h3>${l.join('')}</div>`;
+  }}
+ else{const o=[...S.jug].sort((a,b)=>total(b)-total(a)),m=total(o[0]),g=o.filter(x=>total(x)===m);
+  h=`<div id="fin"><h2 style="text-align:center">${g.length>1?'¡Empate! '+g.map(x=>esc(x.n)).join(' y '):'¡Ganó '+esc(g[0].n)+'!'}</h2><div class="podio">${[1,0,2].filter(i=>o[i]).map(i=>`<section>${ava(o[i].av??S.jug.indexOf(o[i])%6)}${esc(o[i].n)}<div style="height:${50+(m?total(o[i])/m:0)*100}px">${total(o[i])}</div></section>`).join('')}</div>${o.map(x=>`<div class="fila"><p><span>${esc(x.n)}</span><span>${total(x)}</span></p><small>${x.pts} puntos más ${x.pila} ${x.pila===1?'naipe':'naipes'}${(x.mejor||0)>1?`. Mejor racha: ${x.mejor}`:''}</small></div>`).join('')}${(S.mal||[]).length?`<details open><summary>Para repasar en la Biblia</summary><ul>${S.mal.map(q=>`<li>${q[0]}<br><b>${q[1]}</b> (${q[2]})</li>`).join('')}</ul></details>`:''}<button class="sol ancho" data-otra="1">Jugar otra vez</button></div>`}
+ $('escena').innerHTML=h;girar='';
+}
+$('escena').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.disabled)return;const x=b.dataset;
+ if(x.n){S.naipe=+x.n;S.f='numero';sonar('carta');ver();scrollTo(0,0)}
+ else if(x.q)elegirQ(+x.q);
+ else if(x.a){S.ay.push(x.a);sonar('ayuda');ver()}
+ else if(x.o){S.toque=+x.o;S.res=S.toque===1;S.f='respuesta';parar();ver()}
+ else if(x.r){S.f='respuesta';parar();ver()}
+ else if(x.c)comodin(x.c,+x.k);
+ else if(x.ok){cerrar(x.ok==='1',x.con,+x.k);scrollTo(0,0)}
+ else if(x.otra){nom=S.jug.map(j=>j.n);avs=S.jug.map((j,i)=>j.av??i%6);S=null;antes=null;ver();scrollTo(0,0)}
+});
+$('nombres').addEventListener('input',e=>{nom[e.target.dataset.i]=e.target.value});
+$('nombres').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;if(x.x){nom.splice(+x.x,1);avs.splice(+x.x,1);nombres()}else if(x.v){let a=avs[x.v];do a=(a+1)%6;while(avs.includes(a)&&avs.length<6);avs[x.v]=a;nombres();document.querySelector(`[data-v="${x.v}"]`).focus()}});
+$('mas').onclick=()=>{nom.push('');avs.push([0,1,2,3,4,5].find(a=>!avs.includes(a)));nombres();$('jug'+(nom.length-1)).focus()};
+$('empezar').onclick=()=>{empezar();scrollTo(0,0)};
+$('seguir').onclick=()=>{S=leer();ver();scrollTo(0,0)};
+$('deshacer').onclick=()=>{S=JSON.parse(antes);antes=null;parar();ver()};
+// Salir conserva la partida guardada para poder continuarla.
+$('salir').onclick=()=>{parar();nom=S.jug.map(j=>j.n);avs=S.jug.map((j,i)=>j.av??i%6);const g=S;S=null;$('inicio').hidden=false;$('mesa').hidden=true;nombres();$('seguir').hidden=g.f==='fin';scrollTo(0,0)};
+document.querySelectorAll('.verreglas').forEach(b=>b.onclick=()=>$('reglas').showModal());
+$('sonido').onclick=panelSon;$('bson').onclick=panelSon;$('brank').onclick=()=>verRank();
+$('cerrar').onclick=()=>$('reglas').close();
+const abrir=d=>{if(d&&d.nom){nom=d.nom;avs=d.avs||nom.map((_,i)=>i)}verSon();if(d&&d.S){S=d.S;antes=d.antes;ver()}else{nombres();const g=leer();$('seguir').hidden=!g||g.f==='fin'}};
+// ================= MODO SALA =================
+// El estado completo de la partida (G) viaja como un solo documento salas/CODIGO.
+// En la espera, cada jugador se anota en salas/CODIGO/jug/ID. "red" es la conexión: base compartida o memoria (bots).
+const BOTS=['Tobías','Marta','Beni','Lidia','Rufo'];
+let G=null,red=null,yo='',esp=[],remoto=null,tanda=0,charla=[],leido=0,cont=0,venceG=0,timers=[],pasar=false,miAv=0;
+const cop=()=>JSON.parse(JSON.stringify(G)),hum=j=>!j.bot;
+const mio=()=>G.jug.findIndex(j=>j.id===yo);
+const pre=g=>cat(g.naipe).q[base(g.naipe)+g.q];
+const valG=g=>Math.min(5,...g.ay.map(a=>AY[a][2]));
+const quien=g=>g.jug[g.resp];
+const exG=()=>0;
+const EQ=['Olivo','Vid'],ordenar=(l,g)=>{if(!g.eq||l.length<4||l.length%2)return l;const x=l.slice(1),k=(g.giro||0)%x.length;return [l[0],...x.slice(k),...x.slice(0,k)]};
+const hayEq=(g,n)=>!!g.eq&&n>3&&n%2===0,puntosEq=(g,e)=>g.jug.reduce((s,j,i)=>s+(i%2===e?total(j):0),0);
+const DIF=['Fácil','Normal','Difícil'],TIE=[30,60,90,120];
+const sel=(id,et,ops,v)=>`<label>${et}<select id="${id}">${ops.map(([k,n])=>`<option value="${k}" ${k===v?'selected':''}>${n}</option>`).join('')}</select></label>`;
+const opcs=(g,p,bots)=>`<div class="dos">${sel(p+'rondas','Rondas',[[3,'3, cortita'],[5,'5, normal'],[8,'8, larga'],[12,'12, muy larga']],g.rondas)}${sel(p+'tiempo','Tiempo',TIE.map(s=>[s,s+' segundos']),g.tiempo||60)}${bots?sel(p+'dif','Nivel de los bots',DIF.map((n,i)=>[i,n]),g.dif??1):''}${sel(p+'eq','Modo',[[0,'Todos contra todos'],[1,'En equipos']],g.eq||0)}`;
+const pl=(n,a,b)=>n+' '+(n===1?a:b);
+const nid=()=>Math.random().toString(36).slice(2,10);
+const ses=(k,v)=>{try{if(v===undefined)return JSON.parse(sessionStorage.getItem(k));v===null?sessionStorage.removeItem(k):sessionStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+
+$('listacom').innerHTML=Object.values(OC).map(c=>`<li><b>${c[0]}.</b> ${c[1]}</li>`).join('');
+// ---- Comparar lo que escribe el jugador con la respuesta
+const NUM={un:1,uno:1,una:1,dos:2,tres:3,tercer:3,cuatro:4,cinco:5,seis:6,siete:7,septimo:7,ocho:8,nueve:9,diez:10,doce:12,veinte:20,treinta:30,cuarenta:40,cincuenta:50};
+const VAC=new Set('el la los las lo un una unos unas de del a al en con por su y e o que fue era eran se le les mi es'.split(' '));
+const pal=s=>{const l=s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean);const f=l.filter(w=>!VAC.has(w));return (f.length?f:l).map(w=>NUM[w]?String(NUM[w]):w)};
+const CONOC=new Set(CAT.flatMap(c=>c.q.flatMap(p=>[1,4,5,6].flatMap(i=>pal(p[i])))));
+function lev(a,b){let d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]!==b[j-1]));p=t}}return d[b.length]}
+const igual=(e,u)=>e===u||(!CONOC.has(u)&&e.length>4&&!/\d/.test(e)&&lev(e,u)<=(e.length>7?2:1));
+function acierto(txt,r){const u=pal(txt);if(!u.length)return 0;
+ const vs=[r.replace(/\(.*?\)/g,''),...(r.match(/\((.*?)\)/g)||[])];
+ return Math.max(...vs.map(v=>{const e=pal(v);return e.filter(x=>u.some(y=>igual(x,y))).length/e.length}))}
+
+// ---- Conexión
+let base0;
+function conectar(){return base0||(base0=Promise.race([window.baseFirebase?window.baseFirebase():Promise.resolve(null),new Promise(r=>setTimeout(()=>r(null),15000))]).catch(()=>null).then(d=>{if(!d)base0=null;return d}))}
+function redSala(db,cod){
+ const doc=db.doc('salas/'+cod),col=db.collection('salas/'+cod+'/jug');let cola=Promise.resolve(),bajas=[];
+ const falla=()=>aviso('No se pudo guardar la jugada. Revisá tu conexión a internet.');
+ bajas.push(doc.onSnapshot(s=>{if(!s.exists)return;let g;try{g=JSON.parse(s.data().j)}catch(e){return}
+  remoto=g;if(!G||g.v>G.v){G=g;llego()}},()=>aviso('Se cortó la conexión con la sala.')));
+ bajas.push(col.onSnapshot(s=>{esp=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>a.ts-b.ts);if(G&&G.f==='espera')pintar()},()=>{}));
+ // Si dos juegan a la vez, solo uno consigue escribir la versión v; el otro vuelve al estado real de la mesa.
+ // Charla: cada uno guarda sus últimos mensajes en su propio documento.
+ const dc=db.collection('salas/'+cod+'/charla');let mios=[];
+ bajas.push(dc.onSnapshot(s=>{const l=s.docs.flatMap(d=>{const x=d.data();return (x.m||[]).map(q=>({id:d.id,n:String(x.n).slice(0,16),t:String(q.t).slice(0,120),ts:+q.ts||0}))}).sort((a,b)=>a.ts-b.ts);
+  const vistos=new Set(charla.map(m=>m.id+m.ts)),nuevos=charla.lista?l.filter(m=>!vistos.has(m.id+m.ts)):[];charla=l;charla.lista=true;
+  nuevos.forEach(m=>{if(m.id!==yo){sonar('ayuda');globo(m.id,m.t)}});pintarCharla()},()=>{}));
+ return {decir(x){mios=[...mios,{t:x,ts:Date.now()}].slice(-10);dc.doc(yo).set({n:miNom(),m:mios}).catch(()=>aviso('No se pudo mandar el mensaje.'))},set(g,prev){const j=JSON.stringify(g),tn=tanda;cola=cola.then(async()=>{
+   if(tn!==tanda)return;
+   const bien=await db.escribirSala('salas/'+cod,{j,v:g.v,ts:Date.now()});
+   if(tn!==tanda)return;
+   if(!bien){tanda++;if(G){G=remoto&&remoto.v>=prev.v?remoto:prev;llego()}return}
+  }).catch(falla)},
+  anotar:d=>col.doc(yo).set(d),borrar:()=>col.doc(yo).delete().catch(()=>{}),cortar(){bajas.forEach(f=>typeof f==='function'&&f())}}}
+const redSola=()=>({decir(x){charla=[...charla,{id:yo,n:miNom(),t:x,ts:Date.now()}].slice(-40);pintarCharla()},set(){},anotar(){},borrar(){},cortar(){}});
+function aviso(t){const a=$('aviso');if(a){a.textContent=t;a.hidden=false}const b=$('avisoini');b.textContent=t;b.hidden=false}
+function enviar(g){const prev=G;g.v++;g.a=nid();G=g;red.set(g,prev);llego()}
+
+// ---- Entrar y salir
+const miNom=()=>$('mi').value.trim()||'Jugador';
+function abrirSala(){$('avisoini').hidden=true;$('inicio').hidden=true;$('mesa').hidden=true;$('online').hidden=false;scrollTo(0,0)}
+async function crear(){
+ const b=$('crear');b.disabled=true;b.textContent='Armando la sala…';const db=await conectar();
+ if(db){try{
+  let cod;for(let i=0;i<5;i++){cod=Array.from({length:4},()=>'ABCDEFGHJKLMNPRSTUVXYZ'[Math.random()*22|0]).join('');if(!(await db.doc('salas/'+cod).get()).exists)break}
+  yo=nid();const g={v:1,cod,host:yo,f:'espera',jug:[],bots:0,rondas:5,tiempo:60,dif:1,eq:0,giro:0};
+  await db.doc('salas/'+cod).set({j:JSON.stringify(g),v:g.v,ts:Date.now()});G=g;esp=[];red=redSala(db,cod);
+  await red.anotar({n:miNom(),av:miAv,ts:Date.now()});ses('naipes-sala',{cod,yo});abrirSala();pintar();
+ }catch(e){aviso('No se pudo crear la sala. Revisá tu conexión a internet y probá de nuevo.')}}
+ else aviso('No pude conectarme con las salas. Mientras tanto podés jugar contra bots.');
+ b.disabled=false;b.textContent='Crear una sala';
+}
+async function entrar(cod,viejo){
+ cod=cod.trim().toUpperCase();if(cod.length!==4){aviso('El código tiene 4 letras.');return}
+ $('avisoini').hidden=true;const db=await conectar();if(!db){aviso('No pude conectarme con las salas. Mientras tanto podés jugar contra bots.');return}
+ try{const s=await db.doc('salas/'+cod).get();if(!s.exists){aviso('No encontré la sala '+cod+'. Fijate el código.');return}
+  const g=JSON.parse(s.data().j);yo=viejo||nid();
+  if(g.f!=='espera'){
+   // Partida empezada: se recupera el asiento por identidad o por nombre.
+   let k=g.jug.findIndex(j=>j.id===yo);if(k<0)k=g.jug.findIndex(j=>j.bot&&j.fue&&j.n.toLowerCase()===miNom().toLowerCase());
+   if(k<0){aviso('Esa partida ya empezó.');return}
+   G=g;red=redSala(db,cod);
+   if(g.jug[k].bot){const c=cop();c.jug[k].bot=false;c.jug[k].id=yo;abrirSala();enviar(c)}
+  }else{
+   const l=await db.collection('salas/'+cod+'/jug').get();
+   if(l.docs.length+g.bots>5&&!l.docs.some(d=>d.id===yo)){aviso('La sala ya está llena.');return}
+   G=g;esp=[];red=redSala(db,cod);await red.anotar({n:miNom(),av:miAv,ts:Date.now()});
+  }
+  ses('naipes-sala',{cod,yo});abrirSala();llego();
+ }catch(e){if(red)red.cortar();G=null;aviso('No pude entrar a la sala. Revisá tu conexión a internet.')}
+}
+function irse(){
+ if(G){if(G.f==='espera')red.borrar();
+  else if(G.f!=='fin'&&G.cod){const g=cop(),k=mio();if(k>=0){g.jug[k].bot=true;g.jug[k].fue=true;if(g.host===yo){const h=g.jug.find(hum);if(h)g.host=h.id}g.v++;g.a=nid();red.set(g,G)}}
+  red.cortar()}
+ antF='';antE=0;charla=[];leido=0;pintarCharla();remoto=null;timers.forEach(clearTimeout);clearInterval(cont);G=null;red=null;ses('naipes-sala',null);$('volver').hidden=true;$('online').hidden=true;$('inicio').hidden=false;scrollTo(0,0);
+}
+
+// ---- Partida
+const silla=(id,n,av,bot)=>({id,n,av,bot:!!bot,pts:0,pila:0,racha:0,mejor:0,mano:[],com:[]});
+function repartir(gente){
+ const g=cop();let vis=mem(VIS)||{};if(Object.values(vis).flat().length>TOT*2)vis={};
+ const m=mez([...Array(TOT).keys()]).sort((a,b)=>(vis[a]||[]).length-(vis[b]||[]).length);
+ g.jug=gente.map(p=>({...silla(p.id,p.n,p.av,p.bot),mano:m.splice(0,5),com:mez(Object.keys(OC).filter(c=>gente.length>2||(c!=='ayuda'&&c!=='sopla'))).slice(0,2)}));
+ Object.assign(g,{mazo:m,us:{},mal:[],ronda:1,t:0,id:nid(),porEq:hayEq(g,gente.length)});nuevoTurno(g);enviar(g);
+}
+// Si dos eligieron el mismo animalito, el que llegó después toma uno libre.
+function sumarBots(l,n){const oc=[];for(const p of l){if(oc.includes(p.av))p.av=[0,1,2,3,4,5].find(a=>!oc.includes(a)&&!l.some(q=>q.av===a))??p.av;oc.push(p.av)}const usados=l.map(p=>p.av);for(let i=0;i<n&&l.length<6;i++){const av=[0,1,2,3,4,5].find(a=>!usados.includes(a))??i;usados.push(av);l.push({id:'bot'+i,n:BOTS[i],av,bot:true})}return l}
+function nuevoTurno(g){
+ Object.assign(g,{naipe:null,q:null,ay:[],ef:[],ops:[],txt:'',ok:null,gano:0,seg:0,resp:g.t,ayu:-1,sug:'',suelta:null,dos:false,otra:false,f:'elegir'});
+ const n=g.jug.length;g.der=-1;for(let d=1;d<n;d++){const k=(g.t+d)%n;if(g.jug[k].mano.length){g.der=k;break}}
+ if(g.ronda>g.rondas||g.der<0)g.f='fin';
+}
+const libG=(g,k)=>{const u=g.us[k]||[],l=[0,1,2].filter(x=>!u.includes(x));return l.length?l:[0,1,2].filter(x=>x!==g.q)};
+function preguntar(g,q){g.q=q;g.us[g.naipe]=[...(g.us[g.naipe]||[]),q];g.ops=mez([1,4,5,6]);g.f='pregunta';g.seg=g.tiempo||60;g.reloj=nid()}
+function resolver(g,ok){
+ const j=quien(g),d=g.jug[g.der],p=pre(g);g.ok=ok;g.gano=ok?valG(g)+exG(g):0;
+ j.pts+=g.gano;d.mano=d.mano.filter(x=>x!==g.naipe);
+ if(ok){j.pila++;j.racha++;j.mejor=Math.max(j.mejor,j.racha);if(g.ayu>=0){g.jug[g.ayu].pila++;g.mazo.shift()}}
+ else{j.racha=0;g.suelta=g.naipe;g.mal.push({p:p[0],r:p[1],c:p[2]})}
+ reponer(g);g.f='result';
+}
+const reponer=g=>{for(const j of g.jug)while(j.mano.length<5&&g.mazo.length)j.mano.push(g.mazo.shift())};
+function responder(txt,op){
+ const g=cop(),p=pre(g);g.txt=op?p[op]:txt.trim().slice(0,80);
+ const a=op?+(op===1):acierto(g.txt,p[1]);
+ if(a===1)resolver(g,true);else if(op||!g.txt)resolver(g,false);
+ else if(hum(g.jug[g.der]))g.f='juez';else resolver(g,a>=.5);
+ enviar(g);
+}
+function seguirG(){const g=cop();if(g.suelta!==null)g.mazo.push(g.suelta);reponer(g);if(++g.t===g.jug.length){g.t=0;g.ronda++}nuevoTurno(g);enviar(g)}
+// Cuándo puede jugar cada comodín el jugador k.
+function puede(c,k){
+ const g=G;if(!g||k<0||!g.jug[k]||!g.jug[k].com.includes(c))return false;
+ const p=g.f==='pregunta',yoR=g.resp===k,ajeno=!yoR&&g.der!==k;
+ return c==='investiga'||c==='otra'?p&&yoR:c==='ayuda'?p&&ajeno&&g.ayu<0:c==='sopla'?p&&ajeno&&g.resp===g.t&&g.ayu!==k:
+  c==='alpiste'?g.f==='result'&&!g.ok&&!yoR&&g.suelta!==null:g.f==='result'&&g.ok&&yoR&&!g.dos;
+}
+function tirar(c,k,de){
+ if(!puede(c,k))return;const g=cop(),j=g.jug[k],reloj=s=>{g.seg=s;g.reloj=nid()};
+ j.com=j.com.filter(x=>x!==c);g.ef.push({k:c,n:j.n});
+ if(c==='investiga')reloj(300);
+ if(c==='otra'){g.ay=[];g.sug='';g.f='numero'}
+ if(c==='sopla'){g.resp=k;g.ay=[];g.ayu=-1;g.sug='';reloj(g.tiempo||60)}
+ if(c==='ayuda'){g.ayu=k;reloj(g.tiempo||60)}
+ if(c==='alpiste'){j.pila++;g.suelta=null}
+ if(c==='vale2'){const r=g.jug[de];if(r){const x=mez(r.mano)[0];r.mano=r.mano.filter(y=>y!==x)}else g.mazo.shift();j.pila++;g.dos=true;reponer(g)}
+ enviar(g);
+}
+// Cada celular mueve solo lo suyo; el anfitrión mueve a los bots.
+let dando=false,voltear=false,volo='',antF='',antT=-1,antR='',antE=0;
+function llego(){
+ timers.forEach(clearTimeout);timers=[];pasar=false;
+ const v=G.v,tr=(f,ms)=>timers.push(setTimeout(()=>{if(G&&G.v===v)f()},ms));
+ if(G.f==='espera'){pintar();return}
+ const j=quien(G),mando=j&&(j.bot?G.host===yo:j.id===yo);
+ if(G.f==='pregunta'&&G.reloj!==antR){antR=G.reloj;venceG=Date.now()+G.seg*1000}
+ if(G.f!==antF||G.resp!==antT){
+  if(G.f==='result'){sonar(G.ok?'bien':'mal');fiesta(G.ok,`${esc(j.n)}<br>${G.ok?'¡Bien! ':''}+${G.gano}`)}
+  else if(G.f==='pregunta')sonar('carta');else if(G.f==='fin'){sonar('fin');if(G.id&&mio()>=0)anotarSala()}
+  else if(G.f==='elegir'&&j.id===yo)sonar('ayuda');
+  if(G.f==='numero')voltear=true;
+  if(!G.cod&&G.f==='result'&&Math.random()<.45){const b=mez(G.jug.filter(x=>x.bot&&x!==j))[0];if(b)setTimeout(()=>{if(G&&!G.cod)globo(b.id,mez(G.ok?['¡Amén!','¡Bien ahí!','¡Buena esa!','Esa no la sabía']:['¡Casi!','¡Uy, por poco!','¡Qué difícil!'])[0])},2100)}
+  if(G.f==='result'&&G.ok){const k=G.resp;setTimeout(()=>volar(k),1500)}
+  antF=G.f;antT=G.resp}
+ // Naipes que viajan: al que lo ganó, o debajo del mazo si nadie acertó.
+ if(antF===''||antF==='espera'||(antF==='fin'&&G.f==='elegir')){dando=true;[0,1,2,3,4,5,6].forEach(i=>setTimeout(()=>sonar('tic'),i*130));setTimeout(()=>{dando=false},1500)}
+ if(G.ef.length>antE&&G.f!=='numero'){const e=G.ef[G.ef.length-1];sonar('ayuda');fiesta(1,`${esc(e.n)}<br>¡${OC[e.k][0]}!`);
+  if(e.k==='alpiste'||e.k==='vale2'){const k=G.jug.findIndex(x=>x.n===e.n);setTimeout(()=>volar(k),900)}}
+ antE=G.ef.length;
+ if(G.host===yo&&G.f==='result'&&!G.ok&&G.suelta!==null){const k=G.jug.findIndex((x,i)=>x.bot&&puede('alpiste',i));if(k>=0&&Math.random()<.6)tr(()=>tirar('alpiste',k),3500)}
+ if(mando){
+  if(G.f==='result'){if(j.bot&&puede('vale2',G.resp))tr(()=>tirar('vale2',G.resp),2200);tr(()=>seguirG(),G.ok?(puede('vale2',G.resp)?10000:4500):G.suelta===null?3500:7000)};
+  if(G.f==='juez')tr(()=>{const g=cop();resolver(g,acierto(g.txt,pre(g)[1])>=.5);enviar(g)},40000);
+  if(j.bot){
+   if(G.f==='elegir')tr(()=>{const g=cop();g.naipe=mez(g.jug[g.der].mano)[0];g.f='numero';enviar(g)},1500);
+   if(G.f==='numero')tr(()=>{const g=cop();preguntar(g,mez(libG(g,g.naipe))[0]);enviar(g)},1200);
+   if(G.f==='pregunta'&&G.ayu>=0)tr(()=>responder(G.sug),G.sug?1500:40000);
+   else if(G.f==='pregunta')tr(()=>{if(!G.ay.length&&Math.random()<[.7,.45,.15][G.dif??1]){const g=cop();g.ay.push(mez(Object.keys(AY))[0]);enviar(g)}else responder('',Math.random()<[.35,.6,.88][G.dif??1]?1:4)},6500)}
+  else if(G.f==='pregunta')tr(()=>{const e=$('otxt');responder(e?e.value:'')},Math.max(0,venceG-Date.now()));
+ }else if(G.f!=='fin'&&G.f!=='juez')tr(()=>{pasar=true;pintar()},(G.f==='pregunta'?G.seg+10:40)*1000);
+ pintar();
+}
+
+// ---- Ranking: se guarda en este celular
+const RK='naipes-rank';
+function anotar(id,jug,ganan,contraBots){
+ const k=mem(RK)||{ids:[],p:{},b:{g:0,j:0}};if(k.ids.includes(id))return;k.ids=[...k.ids,id].slice(-30);
+ if(contraBots){const i=jug.findIndex(j=>!j.bot);k.b.j++;if(ganan(i))k.b.g++}
+ else jug.forEach((j,i)=>{if(j.bot)return;const c=j.n.trim().toLowerCase(),x=k.p[c]||{g:0,j:0,m:0};x.n=j.n;x.av=j.av??i%6;x.j++;if(ganan(i))x.g++;x.m=Math.max(x.m,total(j));k.p[c]=x});
+ mem(RK,k);
+}
+function anotarSala(){const m=Math.max(...G.jug.map(total)),a=puntosEq(G,0),b=puntosEq(G,1);anotar(G.id,G.jug,i=>G.porEq?(i%2?b>=a:a>=b):total(G.jug[i])===m,G.jug.filter(hum).length<2)}
+function verRank(){
+ const k=mem(RK)||{p:{},b:{g:0,j:0}},l=Object.values(k.p).sort((a,b)=>b.g-a.g||b.m-a.m);
+ detalle(`<h2>Ranking</h2>${l.length?`<div class="rank">${l.slice(0,20).map((x,i)=>`<p><b class="pu">${i+1}</b>${ava(x.av|0)}<span><b>${esc(x.n)}</b><small>Ganó ${x.g} de ${x.j}. Récord: ${pl(x.m,'punto','puntos')}</small></span></p>`).join('')}</div>`:'<p>Cuando terminen una partida entre amigos, acá va a aparecer quién gana más.</p>'}${k.b.j?`<p>Contra bots ganaste ${k.b.g} de ${k.b.j}.</p>`:''}<small>Se guarda en este celular.</small>${l.length||k.b.j?'<button data-borra="1">Borrar ranking</button>':''}`);
+}
+// ---- Charla
+const FRASES=['¡Amén!','¡Bien ahí!','¡Gloria a Dios!','¡Casi!','¡Qué difícil!','Dale, te toca','¡Buena esa!','Jajaja'];
+function decir(x){x=x.trim().slice(0,120);if(!x||!G||!red)return;red.decir(x);globo(yo,x);$('detalle').close()}
+function globo(id,x){
+ if(!G||G.f==='espera'||G.f==='fin')return;const k=G.jug.findIndex(j=>j.id===id),d=k<0?null:asiento(k);if(!d)return;
+ const a=d.getBoundingClientRect(),e=document.createElement('div');e.className='globo';e.textContent=x;document.body.append(e);
+ const w=e.offsetWidth,abajo=k===mio(),X=Math.max(8,Math.min(innerWidth-w-8,a.left+a.width/2-w/2));
+ e.style.left=X+'px';e.style.top=(abajo?a.top-e.offsetHeight-10:a.top+70)+'px';e.classList.toggle('sube',!abajo);setTimeout(()=>e.remove(),4200);
+}
+function pintarCharla(){
+ const l=$('mensajes'),n=charla.filter(m=>m.id!==yo&&m.ts>leido).length;$('sinleer').hidden=!n||!!l;$('sinleer').textContent=n;
+ if(l){leido=Date.now();l.innerHTML=charla.length?charla.slice(-40).map(m=>`<p class="${m.id===yo?'mio':''}"><b>${esc(m.n)}</b> ${esc(m.t)}</p>`).join(''):'<p>Todavía no hay mensajes.</p>';l.scrollTop=1e6}
+}
+function abrirCharla(){detalle(`<h2>Charla</h2><div id="mensajes"></div><div class="frases">${FRASES.map(f=>`<button data-frase="${f}">${f}</button>`).join('')}</div><form id="fcharla" class="soy"><input id="tcharla" maxlength="120" autocomplete="off" placeholder="Escribí un mensaje" aria-label="Mensaje"><button class="si">Mandar</button></form>`);pintarCharla();$('fcharla').onsubmit=e=>{e.preventDefault();decir($('tcharla').value)}}
+const asiento=k=>{const m=mio(),n=G.jug.length;return k===m?document.querySelector('#online .yo'):document.querySelectorAll('.rivales section')[(k-m-1+n)%n]};
+// ---- Dibujo
+const quieto=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function volar(k){
+ if(!G||quieto()||$('online').hidden)return;const c=$('centro'),d=asiento(k);if(!c||!d)return;
+ const a=c.getBoundingClientRect(),b=d.getBoundingClientRect(),e=document.createElement('div');e.innerHTML='<svg class="vuela" viewBox="0 0 100 140" preserveAspectRatio="none"><use href="#dorso"/></svg>';
+ const s=e.firstChild,x=a.left+a.width/2-32,y=a.top+a.height/2-45;s.style.left=x+'px';s.style.top=y+'px';document.body.append(s);
+ const X=b.left+b.width/2-32-x,Y=b.top+b.height/2-45-y;sonar('carta');
+ s.animate([{transform:'scale(1.5) rotate(0)',opacity:0},{transform:'scale(1.5) rotate(0)',opacity:1,offset:.2},{transform:`translate(${X}px,${Y}px) scale(.35) rotate(360deg)`,opacity:1}],{duration:850,easing:'cubic-bezier(.5,0,.3,1)'}).onfinish=()=>s.remove();
+}
+const fondo=c=>`<svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#${c}"/></svg>`;
+function pintar(){
+ if(!G)return;const o=$('ocuerpo'),ya=$('otxt'),val=ya?ya.value:'',foco=ya&&document.activeElement===ya;
+ const host=G.host===yo,av='<p id="aviso" hidden></p>';clearInterval(cont);
+ if(G.f==='espera'){
+  $('odonde').textContent='Sala de espera';const l=ordenar(sumarBots(esp.map(p=>({...p})),G.bots),G),eq=hayEq(G,l.length);
+  o.innerHTML=`${av}<h2>Pasales este código a tus amigos</h2><div class="cod">${esc(G.cod)}</div><button class="sol" data-inv="1">Invitar por WhatsApp</button><p>Con el enlace entran directo. También pueden abrir el juego y escribir el código.</p><div class="sentados">${l.map((p,i)=>`<p>${ava(p.av|0)}${esc(p.n)}${p.id===yo?' (vos)':''}${p.bot?' (bot)':''}${eq?`<i class="eq e${i%2}">${EQ[i%2]}</i>`:''}</p>`).join('')}</div>${G.eq&&!eq?'<p>Para jugar en equipos tienen que ser 4 o 6. Pueden completar con bots.</p>':''}${eq&&host?'<button data-giro="1">Cambiar las parejas</button>':''}${host?`<div class="dos"><button data-bot="1" ${l.length>5?'disabled':''}>Agregar bot</button><button data-bot="-1" ${G.bots?'':'disabled'}>Quitar bot</button></div>${opcs(G,'o',G.bots)}</div><button class="sol" data-ini="1" ${l.length<2?'disabled':''}>${l.length<2?'Falta al menos un jugador':'Repartir y jugar'}</button>`:'<p>Esperando a que el anfitrión reparta las cartas.</p>'}`;return}
+ const m=mio(),j=quien(G),d=G.jug[G.der],soy=G.resp===m,ayudo=G.ayu===m,due=G.der===m;
+ $('odonde').textContent=G.f==='fin'?'Final':G.cod?`${G.cod}, ronda ${G.ronda}/${G.rondas}`:`Ronda ${G.ronda} de ${G.rondas}`;
+ if(G.f==='fin'){o.innerHTML=av+finG(host);return}
+ let c='';
+ if(G.f==='elegir')c=`<h2 style="text-align:center">${soy?'¡Te toca!':'Juega '+esc(j.n)}</h2><p>${soy?`Elegí un naipe de ${esc(d.n)}, a tu derecha`:`Está eligiendo una carta ${due?'tuya':'de '+esc(d.n)}`}</p><div class="mano">${d.mano.map((k,i)=>`<button class="naipe" ${soy?'':'disabled'} style="--i:${i}" data-n="${k}" aria-label="Naipe ${i+1}, boca abajo"><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><use href="#dorso"/></svg></button>`).join('')}</div>`;
+ else{const t=cat(G.naipe);c=`${voltear?'<div class="volteo"><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><use href="#dorso"/></svg>':''}<article class="carta" style="--c:${t.c};--t:${t.t}"><header><span>${t.n}</span><span>${G.q===null?'':G.q+1}</span></header>`;
+  if(G.f==='numero')c+=`<svg class="escena" viewBox="0 24 100 52" preserveAspectRatio="xMidYMid slice" style="background:${t.f};height:120px" aria-hidden="true"><use href="#e${CAT.indexOf(t)}" width="100" height="120"/></svg><div class="cuerpo"><p>${soy?'¿Qué pregunta querés?':esc(j.n)+' elige la pregunta'}</p><div class="tres">${[0,1,2].map(q=>`<button class="num" data-q="${q}" ${soy&&libG(G,G.naipe).includes(q)?'':'disabled'} aria-label="Pregunta ${q+1}">${q+1}</button>`).join('')}</div></div>`;
+  else{const p=pre(G),has=a=>G.ay.includes(a),ve=G.f==='pregunta';c+=`<div class="cuerpo"><div class="preg"><svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#e${CAT.indexOf(t)}"/></svg><h3>${p[0]}</h3></div>`;
+   if(ve){
+    if(has('pista'))c+=`<p class="dato"><small>Chispa dice</small>${p[3]}</p>`;
+    if(has('rollo')||G.ef.some(e=>e.k==='investiga'))c+=`<p class="dato"><small>Buscá en</small>${p[2]}</p>`;
+    const ops=has('op')?G.ops:[];
+    if(G.sug)c+=`<p class="dato"><small>Ayuda de ${esc(G.jug[G.ayu].n)}</small>${esc(G.sug)}</p>`;
+    else if(G.ayu>=0&&!ayudo)c+=`<p>${esc(G.jug[G.ayu].n)} está escribiendo una ayuda…</p>`;
+    if(ops.length)c+=`<div class="dos">${ops.map(x=>`<button class="op" data-o="${x}" ${soy?'':'disabled'}>${p[x]}</button>`).join('')}</div>`;
+    else if(soy)c+=`<form class="resp1"><input id="otxt" maxlength="80" autocomplete="off" aria-label="Tu respuesta" placeholder="Tu respuesta"><button class="sol">Va</button></form>`;
+    if(ayudo&&!G.sug)c+=`<form class="resp1"><input id="otxt" maxlength="80" autocomplete="off" aria-label="Tu ayuda" placeholder="Tu ayuda para ${esc(j.n)}"><button class="sol">Mandar</button></form>`;
+    c+=`<p><span class="vale">Vale ${pl(valG(G)+exG(G),'punto','puntos')}</span>, quedan <b id="oreloj"></b></p>`;
+    if(soy)c+=`<div class="tres">${Object.entries(AY).map(([k,a])=>`<button class="ayu ${has(k)?'ya':''}" data-a="${k}" ${has(k)?'disabled':''}>${dib(a[3])}<b>${a[0]}</b>${{rollo:'cita',pista:'pista',op:'opción'}[k]}: ${a[2]}</button>`).join('')}</div>`;
+    else c+=due?`<p class="dato"><small>Es tu carta. Solo vos ves la respuesta</small>${p[1]}</p>`:`<p>${esc(j.n)} está pensando…</p>`;
+   }else if(G.f==='juez'){c+=`<p>${esc(j.n)} respondió</p><p class="resp">${esc(G.txt)}</p>`+(due?`<p class="dato"><small>La carta dice</small>${p[1]}</p><p>¿Se la das por buena?</p><div class="dos"><button class="si" data-ok="1">Vale</button><button class="no" data-ok="0">No vale</button></div>`:`<p>${esc(d.n)} mira la carta y decide si vale.</p>`)}
+   else c+=`${G.txt?`<p>${esc(j.n)} respondió «${esc(G.txt)}»</p>`:`<p>${G.ok?'':'Se terminó el tiempo'}</p>`}<p>La respuesta es</p><p class="resp">${p[1]}</p><p>${p[2]}</p><p class="vale">${esc(j.n)} suma ${pl(G.gano,'punto','puntos')}</p>${G.ok&&(soy||j.bot)?'<button class="sol" data-sig="1">Seguir</button>':''}`;
+   c+='</div>'}
+  c+='</article>'+(voltear?'</div>':'');voltear=false;
+  if(G.ef.length)c+=`<p>En la mesa: ${G.ef.map(e=>OC[e.k][0]+' ('+esc(e.n)+')').join(', ')}</p>`}
+ if(pasar)c+=`<button data-pasar="1">${esc(j.n)} no responde. Saltear su turno</button>`;
+ const y=G.jug[m]||silla(yo,'',0);
+ const animo=G.f==='result'?G.ok?'feliz':'triste':'';
+ const n=G.jug.length,riv=Array.from({length:n-1},(_,i)=>(m+1+i)%n);
+ o.innerHTML=`${av}<div class="rivales">${riv.map((i,z)=>{const x=G.jug[i];return `<section class="${i===G.resp?'on '+animo:''} ${G.porEq?'q'+i%2:''}" style="--d:${Math.abs(z-(n-2)/2)}"><div>${ava(x.av)}<b>${total(x)}</b></div><span>${esc(x.n)}</span><em>${x.mano.map(()=>'<svg viewBox="0 0 100 140" aria-hidden="true"><use href="#dorso"/></svg>').join('')}</em></section>`}).join('')}</div><div id="centro">${G.porEq?`<p class="marca"><span class="eq e0">${EQ[0]} ${puntosEq(G,0)}</span><span class="eq e1">${EQ[1]} ${puntosEq(G,1)}</span></p>`:''}${c}</div><p class="yo ${soy?animo:''} ${G.porEq?'q'+m%2:''}">${ava(y.av)}<span>${esc(y.n)}</span><b>${pl(total(y),'punto','puntos')}</b><span>Tu mazo: ${y.pila}</span></p><div id="manita"><div class="fan ${dando?'dando':''}">${y.mano.map((k,i)=>`<button data-ver="${k}" style="--n:${i};--x:${(2-i)*30}px;--c:${cat(k).c};--t:${cat(k).t};--k:${i-(y.mano.length-1)/2}" aria-label="Tu naipe de ${cat(k).n}">${ico(cat(k))}<i><svg viewBox="0 0 50 50" aria-hidden="true">${cat(k).i}</svg></i></button>`).join('')}</div><div class="coms ${dando?'dando':''}">${y.com.map((k,i)=>`<button style="--n:${5+i};--x:${-(2+i)*30}px" class="com ${puede(k,m)?'lista':''}" data-com="${k}" aria-label="Comodín ${OC[k][0]}">${fondo('k-'+k)}<span>${k==='otra'?'Otra vez':k==='ayuda'?'Solida\u00adridad':OC[k][0]}</span></button>`).join('')}</div></div>`;
+ girar='';
+ const e=$('otxt');if(e){e.value=val;if(foco)e.focus()}
+ const r=$('oreloj');if(r){let ult=-1;const p=()=>{const s=Math.max(0,Math.ceil((venceG-Date.now())/1000));r.textContent=(s/60|0)+':'+String(s%60).padStart(2,'0');if(soy&&s<=5&&s!==ult&&s){ult=s;sonar('tic')}};p();cont=setInterval(p,250)}
+}
+function finG(host){
+ const o=[...G.jug].sort((a,b)=>total(b)-total(a)),m=total(o[0]),g=o.filter(x=>total(x)===m);
+ const a=puntosEq(G,0),b=puntosEq(G,1),q=a>b?0:1;
+ const tit=G.porEq?(a===b?`¡Empate! ${a} a ${b}`:`¡Ganó el equipo ${EQ[q]}! ${Math.max(a,b)} a ${Math.min(a,b)}`):g.length>1?'¡Empate! '+g.map(x=>esc(x.n)).join(' y '):'¡Ganó '+esc(g[0].n)+'!';
+ return `<h2 style="text-align:center">${tit}</h2><div class="podio">${[1,0,2].filter(i=>o[i]).map(i=>`<section>${ava(o[i].av)}${esc(o[i].n)}<div style="height:${50+(m?total(o[i])/m:0)*100}px">${total(o[i])}</div></section>`).join('')}</div>${o.map(x=>`<div class="fila"><p><span>${esc(x.n)}${G.porEq?` <i class="eq e${G.jug.indexOf(x)%2}">${EQ[G.jug.indexOf(x)%2]}</i>`:''}</span><span>${total(x)}</span></p><small>${pl(x.pts,'punto','puntos')} más ${pl(x.pila,'naipe','naipes')}${x.mejor>1?'. Mejor racha: '+x.mejor:''}</small></div>`).join('')}${G.mal.length?`<details><summary>Para repasar en la Biblia</summary><ul>${G.mal.map(q=>`<li>${q.p}<br><b>${q.r}</b> (${q.c})</li>`).join('')}</ul></details>`:''}${host?'<button class="sol" data-rev="1">Revancha</button>':'<p>El anfitrión puede pedir revancha.</p>'}<button data-rank="1">Ver ranking</button>`}
+const verRankOtra=()=>{$('detalle').close();setTimeout(verRank,60)};
+function detalle(h){$('detalle').innerHTML=`<div>${h}<button class="sol" data-x="1">Cerrar</button></div>`;if(!$('detalle').open)$('detalle').showModal()}
+$('detalle').addEventListener('close',()=>{$('detalle').innerHTML='';pintarCharla()});
+$('detalle').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.bots)contraBots();else if(b.dataset.borra){if(b.dataset.borra==='2'){mem(RK,{ids:(mem(RK)||{ids:[]}).ids,p:{},b:{g:0,j:0}});verRankOtra();return}b.dataset.borra='2';b.textContent='Tocá otra vez para borrar todo';return}else if(b.dataset.son){cambiarSon(b.dataset.son);return}else if(b.dataset.frase){decir(b.dataset.frase);return}else if(b.dataset.usar&&G)tirar(b.dataset.usar,mio(),b.dataset.de===undefined?-1:+b.dataset.de);$('detalle').close()};
+$('ocuerpo').addEventListener('submit',e=>{e.preventDefault();const t=$('otxt').value;if(!pal(t).length)return;if(G.ayu===mio()){const g=cop();g.sug=t.trim().slice(0,80);$('otxt').value='';enviar(g)}else responder(t)});
+$('ocuerpo').addEventListener('change',e=>{const k={orondas:'rondas',otiempo:'tiempo',odif:'dif',oeq:'eq'}[e.target.id];if(k){const g=cop();g[k]=+e.target.value;enviar(g)}});
+$('ocuerpo').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.disabled||!G)return;const x=b.dataset;
+ if(x.giro){const g=cop();g.giro=(g.giro||0)+1;enviar(g)}
+ else if(x.inv){const u=location.origin+location.pathname+'#sala-'+G.cod,m='¡Jugá conmigo a Naipes del Camino! Entrá a la sala '+G.cod+': '+u;location.href='https://wa.me/?text='+encodeURIComponent(m)}
+ else if(x.bot){const g=cop();g.bots=Math.max(0,Math.min(5,g.bots+ +x.bot));enviar(g)}
+ else if(x.ini)repartir(ordenar(sumarBots(esp.slice(0,6).map(p=>({...p,av:p.av|0,n:String(p.n).slice(0,16)})),G.bots),G));
+ else if(x.n){const g=cop();g.naipe=+x.n;g.f='numero';enviar(g)}
+ else if(x.q){const v=mem(VIS)||{};v[G.naipe]=[...new Set([...(v[G.naipe]||[]),+x.q])];mem(VIS,v);const g=cop();preguntar(g,+x.q);enviar(g)}
+ else if(x.a){const g=cop();g.ay.push(x.a);sonar('ayuda');enviar(g)}
+ else if(x.o)responder('',+x.o);
+ else if(x.ok){const g=cop();resolver(g,x.ok==='1');enviar(g)}
+ else if(x.sig)seguirG();else if(x.pasar)seguirG();
+ else if(x.rank)verRank();else if(x.rev)repartir(G.jug);
+ else if(x.ver){const k=+x.ver;detalle(`<h2>${cat(k).n}</h2><small>Esta carta la responde quien juega a tu izquierda. No le cuentes.</small>${[0,1,2].map(i=>{const p=cat(k).q[base(k)+i];return `<p><b>${i+1}.</b> ${p[0]}<br><b>${p[1]}</b> <small>(${p[2]})</small></p>`}).join('')}`)}
+ else if(x.com){const c=x.com,m=mio();detalle(`<h2>${OC[c][0]}</h2><p>${OC[c][1]}</p>${!puede(c,m)?`<small>${OC[c][2]}</small>`:c==='vale2'?`<p><b>¿De dónde sacás la segunda?</b></p>${G.mazo.length?'<button class="si" data-usar="vale2">Del mazo</button>':''}${G.jug.map((p,i)=>i!==m&&p.mano.length?`<button class="si" data-usar="vale2" data-de="${i}">De ${esc(p.n)}</button>`:'').join('')}`:`<button class="si" data-usar="${c}">Tirar el comodín</button>`}`)}
+});
+$('osalir').onclick=irse;$('ocharla').onclick=abrirCharla;$('osonido').onclick=()=>$('sonido').onclick();
+$('crear').onclick=crear;
+$('fentrar').onsubmit=e=>{e.preventDefault();entrar($('codigo').value)};
+$('conbots').onclick=()=>{const p=mem('naipes-bots')||{rondas:5,tiempo:60,dif:1,n:3};
+ detalle(`<h2>Contra bots</h2>${opcs(p,'b',true)}${sel('bn','Rivales',[1,2,3,4,5].map(n=>[n,n]),p.n)}</div><button class="sol" data-bots="1">Repartir y jugar</button>`)};
+function contraBots(){const v=i=>+$(i).value,p={rondas:v('brondas'),tiempo:v('btiempo'),dif:v('bdif'),n:v('bn'),eq:v('beq')};mem('naipes-bots',p);
+ yo='yo';red=redSola();G={v:1,cod:'',host:yo,f:'espera',jug:[],bots:p.n,...p};abrirSala();repartir(sumarBots([{id:yo,n:miNom(),av:miAv}],p.n))}
+{const p=mem('naipes-yo');if(p){$('mi').value=p.n||'';miAv=p.av|0}
+const g=()=>{$('miav').innerHTML=ava(miAv);mem('naipes-yo',{n:$('mi').value,av:miAv})};g();
+$('mi').oninput=g;$('miav').onclick=()=>{miAv=(miAv+1)%6;g()};
+const s=ses('naipes-sala');if(s){$('volver').hidden=false;$('volver').textContent='Volver a la sala '+s.cod;$('volver').onclick=()=>entrar(s.cod,s.yo)}
+const inv=()=>{const h=/^#sala-([A-Za-z]{4})$/.exec(location.hash);if(h){$('codigo').value=h[1].toUpperCase();aviso('Te invitaron a la sala '+h[1].toUpperCase()+'. Poné tu nombre y tocá «Entrar».');$('avisoini').style.background='#14663a';$('mi').focus();setTimeout(()=>{$('avisoini').style.background=''},15000)}};inv();addEventListener('hashchange',inv)}
+const H=window.claude&&window.claude.hot;
+if(H&&H.snapshot)H.snapshot(()=>({S,antes,nom,avs}));
+if(H&&H.ready)H.ready(abrir);else abrir(H&&H.data);
+}
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>
